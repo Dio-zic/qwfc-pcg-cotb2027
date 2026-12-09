@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Relatório do simulador WFC em Unity</title>
+<style>
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #222; margin: 0 1.2cm; }
+  h1 { font-size: 17pt; margin-bottom: 2pt; }
+  h2 { font-size: 13pt; margin-top: 16pt; border-bottom: 1px solid #bbb; padding-bottom: 2pt; }
+  .sub { color: #555; margin-top: 0; }
+  table { border-collapse: collapse; margin: 6pt 0; font-size: 9.5pt; }
+  th, td { border: 1px solid #aaa; padding: 2pt 6pt; text-align: center; }
+  th { background: #eee; }
+  td.l, th.l { text-align: left; }
+  .ruim { background: #fde2e2; }
+  img { width: 7.6cm; border: 1px solid #ccc; }
+  .fig { display: inline-block; width: 7.8cm; margin: 0 0.2cm 8pt 0; vertical-align: top; font-size: 9pt; color: #444; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<h1>Simulador WFC em Unity: relatório</h1>
+<p class="sub">Projeto: Geração procedural clássica × quântica (WFC / QWFC) · 19/11/2026</p>
+
+<h2>1. O que é</h2>
+<p>Um projeto Unity que gera mundos 3D low poly com Wave Function Collapse. O terreno, a água, as árvores, as pedras e a neve são malhas criadas por código, sem prefabs, texturas ou materiais. Ao apertar Play numa cena vazia, o mundo, a câmera e a luz aparecem sozinhos. Pelo menu na tela dá para escolher a paisagem (Vale, Ilha, Floresta, Montanha, Campo), o método, o tamanho (12 a 40 casas de lado) e a semente. O botão "Medir 100 mundos" mede a taxa de mundos válidos e o tempo de geração.</p>
+<p>Há dois métodos:</p>
+<ul>
+  <li><b>WFC clássico:</b> escolhe a casa de menor entropia, sorteia a peça pelos pesos e propaga as restrições. Se travar, reinicia.</li>
+  <li><b>Ordem fixa:</b> sorteia casa por casa, linha a linha, olhando só a casa da esquerda e a de cima, sem propagação. É o gerador clássico equivalente ao QWFC ideal (Heese, 2024), o mesmo "gêmeo sequencial" usado no artigo. Casas que quebram regras aparecem com cones vermelhos.</li>
+</ul>
+<p><b>Importante:</b> o Unity não roda circuito quântico. Ele reproduz a distribuição que o QWFC ideal sortearia, calculada de forma clássica. Com 13 peças, cada casa precisaria de 4 qubits; um mundo de 26×26 precisaria de 2704 qubits, muito além do que se simula ou se roda em chip hoje. O circuito quântico de verdade fica no código Python (<code>wfc-bench</code>), em grids de até 4×4.</p>
+
+<h2>2. Arquivos</h2>
+<table width="100%">
+  <tr><th class="l">Arquivo</th><th class="l">Conteúdo</th></tr>
+  <tr><td class="l"><code>Assets/WFC/WfcCore.cs</code> (292 linhas)</td><td class="l">Núcleo do WFC em C# puro, sem depender do Unity: 13 peças, regras de vizinhança, pesos guiados por ruído de altitude, WFC clássico e ordem fixa</td></tr>
+  <tr><td class="l"><code>Assets/WFC/WfcWorld.cs</code> (366 linhas)</td><td class="l">Malhas, materiais, câmera orbital, menu (IMGUI) e criação automática do mundo ao apertar Play</td></tr>
+  <tr><td class="l"><code>Assets/WFC/Editor/WfcMenu.cs</code> (18 linhas)</td><td class="l">Item de menu "WFC &gt; Criar mundo na cena"</td></tr>
+</table>
+<p>As 13 peças são Água, Areia, Grama, Grama alta, Colina, Árvore, Árvore na colina, Flores, Pedra, Pedra alta, Pico, Neve e Neve alta. Cada uma tem altura, peso base e uma altitude preferida. Os vizinhos permitidos formam uma cadeia de altitude: água só encosta em água e areia; neve só encosta em pedra alta, pico e neve. Cada paisagem muda os pesos (por exemplo, mais árvores na Floresta) e algumas impõem casas fixas: na Ilha a borda é toda água; na Montanha a borda é grama e o centro é neve alta.</p>
+
+<h2>3. Montagem e verificação</h2>
+<ul>
+  <li><b>Editor:</b> Unity 6000.5.3f1 (Unity 6.5), Linux (Pop!_OS), projeto 3D Built-in, Active Input Handling = Both.</li>
+  <li><b>Compilação:</b> 0 erros e 2 avisos de API obsoleta no Unity 6 (<code>FindFirstObjectByType</code> e <code>FindObjectsOfType</code>, linhas 347 e 357 de <code>WfcWorld.cs</code>). Os avisos não impedem nada.</li>
+  <li><b>Execução dentro do Unity:</b> as 5 paisagens × 2 métodos foram geradas em modo batch (tamanho 26, semente 1), sem nenhuma exceção. Todas as malhas receberam material com o shader Standard.</li>
+  <li><b>Abertura com janela:</b> o editor abriu o projeto sem erros. O mundo aparece ao apertar Play numa cena vazia.</li>
+</ul>
+<table width="100%">
+  <tr><th class="l">Paisagem</th><th>Clássico: objetos / triângulos</th><th>Ordem fixa: objetos / triângulos</th></tr>
+  <tr><td class="l">Vale</td><td>40 / 6962</td><td>40 / 7536</td></tr>
+  <tr><td class="l">Ilha</td><td>41 / 6360</td><td>42 / 7818</td></tr>
+  <tr><td class="l">Floresta</td><td>38 / 18426</td><td>36 / 17334</td></tr>
+  <tr><td class="l">Montanha</td><td>33 / 4804</td><td>34 / 5092</td></tr>
+  <tr><td class="l">Campo</td><td>38 / 35638</td><td>35 / 33214</td></tr>
+</table>
+<p>A Floresta e o Campo têm mais triângulos porque têm muitas árvores e flores.</p>
+
+<h2>4. Medição: 100 mundos por configuração</h2>
+<p>O núcleo (<code>WfcCore.cs</code>, o mesmo arquivo usado pelo Unity) foi compilado com Mono 6.8 e rodado com as sementes 1 a 100, em 5 paisagens × 2 métodos × 3 tamanhos. Máquina: Intel Core i5-13450HX, uma thread. "Válidos" é a porcentagem de mundos sem nenhuma casa quebrando regra. A mesma semente gerou o mesmo mundo em todos os casos (determinismo conferido com a semente 42).</p>
+<table width="100%">
+  <tr><th class="l" rowspan="2">Paisagem</th><th rowspan="2">Lado</th><th colspan="2">WFC clássico</th><th colspan="3">Ordem fixa (equivalente ao QWFC ideal)</th></tr>
+  <tr><th>Válidos</th><th>ms/mundo</th><th>Válidos</th><th>Casas com conflito (média)</th><th>ms/mundo</th></tr>
+  <tr><td class="l">Vale</td><td>12</td><td>100%</td><td>1,0</td><td>100%</td><td>0</td><td>0,07</td></tr>
+  <tr><td class="l">Vale</td><td>26</td><td>100%</td><td>23,4</td><td>100%</td><td>0</td><td>0,31</td></tr>
+  <tr><td class="l">Vale</td><td>40</td><td>100%</td><td>134,0</td><td>100%</td><td>0</td><td>0,70</td></tr>
+  <tr><td class="l">Ilha</td><td>12</td><td>100%</td><td>1,0</td><td>100%</td><td>0</td><td>0,06</td></tr>
+  <tr class="ruim"><td class="l">Ilha</td><td>26</td><td>100%</td><td>15,5</td><td>0%</td><td>58,2</td><td>0,30</td></tr>
+  <tr class="ruim"><td class="l">Ilha</td><td>40</td><td>100%</td><td>102,5</td><td>0%</td><td>91,9</td><td>0,71</td></tr>
+  <tr><td class="l">Floresta</td><td>12</td><td>100%</td><td>1,1</td><td>100%</td><td>0</td><td>0,06</td></tr>
+  <tr><td class="l">Floresta</td><td>26</td><td>100%</td><td>24,0</td><td>100%</td><td>0</td><td>0,27</td></tr>
+  <tr><td class="l">Floresta</td><td>40</td><td>100%</td><td>137,9</td><td>100%</td><td>0</td><td>0,62</td></tr>
+  <tr class="ruim"><td class="l">Montanha</td><td>12</td><td>100%</td><td>0,9</td><td>9%</td><td>7,4</td><td>0,07</td></tr>
+  <tr class="ruim"><td class="l">Montanha</td><td>26</td><td>100%</td><td>20,0</td><td>3%</td><td>17,9</td><td>0,31</td></tr>
+  <tr class="ruim"><td class="l">Montanha</td><td>40</td><td>100%</td><td>120,7</td><td>1%</td><td>29,7</td><td>0,72</td></tr>
+  <tr><td class="l">Campo</td><td>12</td><td>100%</td><td>1,1</td><td>100%</td><td>0</td><td>0,05</td></tr>
+  <tr><td class="l">Campo</td><td>26</td><td>100%</td><td>23,7</td><td>100%</td><td>0</td><td>0,26</td></tr>
+  <tr><td class="l">Campo</td><td>40</td><td>100%</td><td>134,8</td><td>100%</td><td>0</td><td>0,62</td></tr>
+</table>
+<p>Em nenhum dos 1500 mundos do WFC clássico foi preciso reiniciar (0 reinícios em média). Os dados completos estão em <code>resultados_nucleo_100_mundos.csv</code>.</p>
+
+<h2>5. O que os números mostram</h2>
+<ol>
+  <li><b>O WFC clássico nunca falhou:</b> 100% de mundos válidos em todas as paisagens e tamanhos, sem reinício. A propagação de restrições evita os becos sem saída.</li>
+  <li><b>A ordem fixa só falha quando há casas impostas:</b> sem casas fixas (Vale, Floresta e Campo), as regras são folgadas o bastante e a ordem fixa também deu 100%. Na Ilha e na Montanha, que impõem a borda (e o pico da Montanha), a ordem fixa não "enxerga" a borda que vem depois. Quando chega nela, a peça que já está ao lado não combina, e o mapa sai com conflitos. Nas imagens, os cones vermelhos ficam exatamente nas bordas de baixo e da direita, as últimas a serem sorteadas.</li>
+  <li><b>O problema piora com o tamanho:</b> na Ilha, a ordem fixa vai de 100% (12×12) a 0% (26×26 e 40×40); na Montanha, de 9% a 1%. É o mesmo comportamento do artigo, em escala maior: o QWFC sem propagação perde validade quando o grid cresce e as regras ficam mais restritivas.</li>
+  <li><b>Custo:</b> a ordem fixa é de 13 a 190 vezes mais rápida, porque não propaga nada (cerca de 0,7 ms contra 100 a 140 ms em 40×40). Essa rapidez é do lado clássico; não indica nada sobre tempo de chip quântico.</li>
+</ol>
+
+<h2>6. Imagens (tamanho 26, semente 1, renderizadas no Unity)</h2>
+<div class="fig"><img src="imagens/Vale_Classic.png" width="290"><br>Vale, WFC clássico</div>
+<div class="fig"><img src="imagens/Ilha_Classic.png" width="290"><br>Ilha, WFC clássico</div>
+<div class="fig"><img src="imagens/Floresta_Classic.png" width="290"><br>Floresta, WFC clássico</div>
+<div class="fig"><img src="imagens/Montanha_Classic.png" width="290"><br>Montanha, WFC clássico</div>
+<div class="fig"><img src="imagens/Campo_Classic.png" width="290"><br>Campo, WFC clássico</div>
+<div class="fig"><img src="imagens/Ilha_FixedOrder.png" width="290"><br>Ilha, ordem fixa: conflitos (cones vermelhos) nas bordas de baixo e da direita</div>
+<div class="fig"><img src="imagens/Montanha_FixedOrder.png" width="290"><br>Montanha, ordem fixa: 2 casas com conflito perto da borda</div>
+
+<h2>7. Limitações</h2>
+<ul>
+  <li>O Unity usa a distribuição do QWFC ideal, calculada classicamente. Ruído de hardware e circuito real não entram aqui.</li>
+  <li>Os tempos foram medidos com Mono numa CPU de notebook. Dentro do Unity, e num build (IL2CPP), os valores mudam.</li>
+  <li>As regras e pesos das 13 peças foram ajustados à mão para o visual. Não é o mesmo conjunto de peças do artigo (4 e 8 peças).</li>
+  <li>O teste dentro do Unity conferiu geração e malhas, mas não a interação (câmera, menu), que precisa de alguém jogando.</li>
+  <li>Num build, o shader escolhido por <code>Shader.Find</code> pode ser removido. A solução é adicioná-lo em Project Settings &gt; Graphics &gt; Always Included Shaders.</li>
+</ul>
+
+<h2>8. Como abrir</h2>
+<p>Unity Hub &gt; Add &gt; Add project from disk &gt; pasta <code>unity-wfc-teste</code> &gt; abrir &gt; cena vazia &gt; Play. O botão "Opções", no canto superior esquerdo, abre o menu.</p>
+
+</body>
+</html>

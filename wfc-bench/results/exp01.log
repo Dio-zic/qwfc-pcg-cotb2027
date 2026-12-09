@@ -1,0 +1,79 @@
+== costa 2x2
+   CWFC sequencial 1.000
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 1.000 0.0s
+   QWFC sem emaranhamento 0.205 0.0s
+   QWFC ruído p2=0.001 0.968 0.3s
+   QWFC ruído p2=0.005 0.847 0.3s
+   QWFC ruído p2=0.01 0.730 0.4s
+== costa 2x3
+   CWFC sequencial 1.000
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 1.000 0.0s
+   QWFC sem emaranhamento 0.069 0.0s
+   QWFC ruído p2=0.001 0.943 3.3s
+   QWFC ruído p2=0.005 0.758 3.4s
+   QWFC ruído p2=0.01 0.578 3.4s
+== costa 3x3
+   CWFC sequencial 1.000
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 1.000 0.2s
+   QWFC sem emaranhamento 0.014 0.0s
+   QWFC ruído p2=0.001 0.898 89.5s
+   QWFC ruído p2=0.005 0.568 87.6s
+   QWFC ruído p2=0.01 0.353 88.3s
+== costa 3x4
+   CWFC sequencial 1.000
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 1.000 7.1s
+   QWFC sem emaranhamento 0.002 0.9s
+== costa 4x4
+   CWFC sequencial 1.000
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 1.000 258.3s
+   QWFC sem emaranhamento 0.000 0.1s
+== direcional 2x2
+   CWFC sequencial 0.937
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 0.932 0.0s
+   QWFC sem emaranhamento 0.126 0.0s
+   QWFC ruído p2=0.001 0.885 0.3s
+   QWFC ruído p2=0.005 0.711 0.3s
+   QWFC ruído p2=0.01 0.587 0.4s
+== direcional 2x3
+   CWFC sequencial 0.864
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 0.860 0.0s
+   QWFC sem emaranhamento 0.027 0.0s
+   QWFC ruído p2=0.001 0.783 2.9s
+   QWFC ruído p2=0.005 0.526 3.0s
+   QWFC ruído p2=0.01 0.361 2.8s
+== direcional 3x3
+   CWFC sequencial 0.820
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 0.835 0.2s
+   QWFC sem emaranhamento 0.002 0.0s
+   QWFC ruído p2=0.001 0.697 83.5s
+   QWFC ruído p2=0.005 0.315 84.1s
+   QWFC ruído p2=0.01 0.159 84.4s
+== direcional 3x4
+   CWFC sequencial 0.721
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 0.732 6.2s
+   QWFC sem emaranhamento 0.000 0.8s
+== direcional 4x4
+   CWFC sequencial 0.662
+   CWFC restart 1.000
+   CWFC backtracking 1.000
+   QWFC ideal 0.656 80.9s
+   QWFC sem emaranhamento 0.000 0.1s
+ok

@@ -1,0 +1,25 @@
+FakeTorino costa 2x2 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=150 prof=395 t=0.0s
+FakeTorino costa 2x2 ruído do backend: válidos 0.723 [0.702, 0.742] 2q=150 prof=395 t=1.7s
+FakeTorino costa 2x3 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=294 prof=684 t=0.0s
+FakeTorino costa 2x3 ruído do backend: válidos 0.502 [0.481, 0.524] 2q=294 prof=684 t=23.8s
+FakeTorino costa 3x3 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=644 prof=1168 t=0.2s
+FakeTorino costa 3x3 ruído do backend: válidos 0.206 [0.189, 0.225] 2q=644 prof=1168 t=773.4s
+FakeTorino direcional 2x2 ideal roteado: válidos 0.940 [0.928, 0.949] 2q=144 prof=348 t=0.0s
+FakeTorino direcional 2x2 ruído do backend: válidos 0.563 [0.541, 0.585] 2q=144 prof=348 t=1.5s
+FakeTorino direcional 2x3 ideal roteado: válidos 0.853 [0.837, 0.868] 2q=307 prof=599 t=0.0s
+FakeTorino direcional 2x3 ruído do backend: válidos 0.324 [0.304, 0.345] 2q=307 prof=599 t=25.2s
+FakeTorino direcional 3x3 ideal roteado: válidos 0.831 [0.814, 0.847] 2q=591 prof=1093 t=0.1s
+FakeTorino direcional 3x3 ruído do backend: válidos 0.079 [0.068, 0.092] 2q=591 prof=1093 t=754.3s
+FakeSherbrooke costa 2x2 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=157 prof=491 t=0.0s
+FakeSherbrooke costa 2x2 ruído do backend: válidos 0.576 [0.554, 0.597] 2q=157 prof=491 t=1.4s
+FakeSherbrooke costa 2x3 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=290 prof=857 t=0.1s
+FakeSherbrooke costa 2x3 ruído do backend: válidos 0.302 [0.283, 0.323] 2q=290 prof=857 t=32.1s
+FakeSherbrooke costa 3x3 ideal roteado: válidos 1.000 [0.998, 1.000] 2q=603 prof=1785 t=0.2s
+FakeSherbrooke costa 3x3 ruído do backend: válidos 0.101 [0.088, 0.114] 2q=603 prof=1785 t=769.0s
+FakeSherbrooke direcional 2x2 ideal roteado: válidos 0.948 [0.937, 0.956] 2q=151 prof=552 t=0.0s
+FakeSherbrooke direcional 2x2 ruído do backend: válidos 0.485 [0.463, 0.507] 2q=151 prof=552 t=1.0s
+FakeSherbrooke direcional 2x3 ideal roteado: válidos 0.862 [0.846, 0.876] 2q=257 prof=901 t=0.1s
+FakeSherbrooke direcional 2x3 ruído do backend: válidos 0.244 [0.226, 0.263] 2q=257 prof=901 t=30.3s
+FakeSherbrooke direcional 3x3 ideal roteado: válidos 0.821 [0.804, 0.837] 2q=539 prof=1692 t=0.2s
+FakeSherbrooke direcional 3x3 ruído do backend: válidos 0.026 [0.020, 0.034] 2q=539 prof=1692 t=688.5s
+ok

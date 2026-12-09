@@ -1,0 +1,8 @@
+.omc/
+__pycache__/
+*.pyc
+unity-wfc-teste/Library/
+unity-wfc-teste/Temp/
+unity-wfc-teste/Logs/
+unity-wfc-teste/UserSettings/
+*.zip

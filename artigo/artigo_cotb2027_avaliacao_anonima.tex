@@ -132,7 +132,7 @@ As contribuições são cinco: (i) avaliação com margens de erro e repetiçõe
 
 \textbf{Chips reais (Q2).} A Figura~\ref{fig:validos} resume as taxas de mapas válidos. Após o roteamento, os circuitos têm de 144 a 301 portas de 2 qubits em 2$\times$2 e 2$\times$3. Todas essas contagens são \emph{medidas} nos circuitos enviados ao Kingston: 624 e 608 portas em 3$\times$3, na costa e no direcional, e 1465 e 1442 em 4$\times$4.
 
-Cada circuito pequeno foi enviado 8 vezes a cada chip, como mostra a Tabela~\ref{tab:chips}. Dentro de um mesmo layout, o desvio-padrão entre envios ficou entre 1 e 2 pontos percentuais. O Kingston foi o melhor chip em todos os casos das execuções realizadas, mas os chips foram medidos em horários diferentes, e a calibração do dia também pesa. Em 3$\times$3, ele gerou 24\% na costa e 9\% no direcional, com IC de Wilson de 21--27\% e 8--11\%. Em 4$\times$4, num único job, os valores foram 6,4\% e 0,1\%, este último igual a 1 mapa em 1000, com IC de 5,0--8,1\% e 0,02--0,56\%; a variação entre execuções pode deslocar esse nível em cerca de 10 pontos percentuais. Q2 é sustentada nos casos testados: os intervalos de 95\% de 2$\times$2 e de 4$\times$4 não se sobrepõem.
+Cada circuito pequeno foi enviado 8 vezes a cada chip, como mostra a Tabela~\ref{tab:chips}. Dentro de um mesmo layout, o desvio-padrão entre envios ficou entre 1 e 2 pontos percentuais. O Kingston foi o melhor chip em todos os casos das execuções realizadas, mas os chips foram medidos em horários diferentes, e a variação entre execuções também pesa. Em 3$\times$3, ele gerou 24\% na costa e 9\% no direcional, com IC de Wilson de 21--27\% e 8--11\%. Em 4$\times$4, num único job, os valores foram 6,4\% e 0,1\%, este último igual a 1 mapa em 1000, com IC de 5,0--8,1\% e 0,02--0,56\%; a variação entre execuções pode deslocar esse nível em cerca de 10 pontos percentuais. Q2 é sustentada nos casos testados: os intervalos de 95\% de 2$\times$2 e de 4$\times$4 não se sobrepõem.
 
 \begin{figure*}[t]
   \centering
@@ -184,7 +184,7 @@ No 4$\times$4 do Kingston, foram medidos 6,4\% de mapas válidos na costa e 0,1\
 \begin{figure*}[t]
   \centering
   \includegraphics[width=0.5\textwidth]{figura_unity.png}
-  \caption{Capturas do protótipo em Unity 6, com 13 peças, mapas de 26$\times$26 e semente 1. (a, c) CWFC, sem casas erradas. (b, d) Ordem fixa, no modelo do QWFC ideal, com 49 e 2 casas erradas marcadas por cones vermelhos.}
+  \caption{Capturas do protótipo em Unity 6, com 13 peças, mapas de 26$\times$26 e semente 1. (a, c) CWFC, sem casas erradas. (b, d) Ordem fixa, no modelo do QWFC ideal, com 49 e 2 casas erradas marcadas por cones vermelhos. Casa errada é uma casa que viola uma regra de vizinhança com alguma vizinha.}
   \label{fig:unity}
 \end{figure*}
 

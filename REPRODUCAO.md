@@ -41,9 +41,8 @@ Segredos: as credenciais da IBM nunca ficam no código. `exp04_ibm_real.py` lê 
 
 ## 3. Versões e ambiente
 
-- Python 3.13 e NumPy 2.5.3 na verificação final.
-- Qiskit 2.6.3 e Qiskit Aer 0.18.4, SciPy 1.18.1: usados na verificação do TVD da poda, em 10/12/2026.
-- Os experimentos de 10 a 26/11/2026 usaram o `qiskit-ibm-runtime` 0.51.0 em um dos registros. **As versões exatas do Qiskit e do Aer desses experimentos não foram gravadas na época.** Isso será registrado nas próximas rodadas.
+- Experimentos de 10 a 11/11/2026: Python 3.13, Qiskit 2.6.2, Qiskit Aer 0.18.2 e qiskit-ibm-runtime 0.51 a 0.52, segundo o rascunho de 11/11. Para os experimentos de 26/11, a versão não foi gravada.
+- Verificação do TVD da poda (10/12/2026): Qiskit 2.6.3, Qiskit Aer 0.18.4, SciPy 1.18.1, NumPy 2.5.3.
 - Os retratos do FakeTorino e do FakeSherbrooke são os que acompanham a versão do Qiskit instalada, e podem ser mais antigos que os chips reais.
 - Unity 6000.5.3f1; a bateria roda fora do editor com Mono 6.8.0.105, uma thread.
 

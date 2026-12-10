@@ -145,7 +145,7 @@ As contribuições são cinco: (i) avaliação com margens de erro e repetiçõe
 
 \textbf{Bases de comparação.} O sorteio com rejeição~\cite{vonneumann1951} sorteia cada casa de forma independente, pelos pesos das peças, e descarta mapas inválidos. O número esperado de tentativas é $1/p$, com $p$ a probabilidade exata de aceitação, calculada por matriz de transferência.
 
-\textbf{Inventário.} Os 4 casos pequenos, costa e direcional em 2$\times$2 e 2$\times$3, foram enviados em 3 chips, 8 jobs por chip, 1000 medições por circuito: 96 observações, resumidas nas 12 médias da Tabela~\ref{tab:chips}. Os 92 pontos do ajuste exponencial são essas 12 médias, 72 compilações de 6 layouts nos 3 chips, 4 pontos de 3$\times$3 e 4$\times$4 no Kingston e 4 pontos de 8 peças; cada ponto é a taxa bruta de um job, ou a média de 8, e nenhum foi excluído. O HWFC condicionado usou 289 circuitos de bloco, 100 medições cada. O Unity, 36\,512 mundos de 8 paisagens, 5 modos e 5 tamanhos. Matrizes de regras, pesos, sementes, jobs e versões estão no material de reprodução.
+\textbf{Inventário.} Os 4 casos pequenos, costa e direcional em 2$\times$2 e 2$\times$3, foram enviados em 3 chips, 8 jobs por chip, 1000 medições por circuito: 96 observações, resumidas nas 12 médias da Tabela~\ref{tab:chips}. Os 92 pontos do ajuste exponencial são essas 12 médias, 72 compilações de 6 layouts nos 3 chips, 4 pontos de 3$\times$3 e 4$\times$4 no Kingston e 4 pontos de 8 peças; cada ponto é a taxa bruta de um job, ou a média de 8, e nenhum foi excluído. O HWFC condicionado usou 289 circuitos de bloco, 100 medições cada. O Unity, 36\,512 mundos de 8 paisagens, 5 modos e 5 tamanhos. Regras, pesos, sementes e jobs estão no material de reprodução.
 
 \section{Resultados}\label{sec:resultados}
 \textbf{Simulador ideal (Q1).} Onde o vetor de estado cabe em memória, a distribuição exata do circuito coincide com a do CWFC sequencial, com TVD da ordem de $10^{-15}$, o erro numérico. Em 3$\times$3 no conjunto direcional, a validade exata do gerador sequencial é 82,6\%; as amostras de 2000 a 5000 mapas deram 83,1\% no QWFC e 82,0\% no CWFC sequencial, uma diferença de amostragem, e não de distribuição. Nos testes, todos os mapas do CWFC com propagação foram válidos; é uma observação experimental, sem garantia formal. Sem as portas controladas, cada casa é sorteada de forma independente, e em 3$\times$3 os válidos caem para 1,4\% na costa e 0,2\% no direcional; em 4$\times$4, para 0\%. Assim, são as correlações do circuito que carregam as regras. Q1 é respondida: a igualdade era esperada pela construção do circuito.
@@ -248,10 +248,10 @@ Em simulador ideal, o QWFC reproduz o gerador clássico de mesma ordem. Em chips
 \textbf{Trabalhos futuros.}\label{sec:trabalhos_futuros} Como próximos passos, propõe-se executar o HWFC condicionado com sessões e em mais chips. Também se propõe comparar com o WFC aninhado~\cite{nie2024}, medir o tempo até a solução~\cite{koch2026} e analisar a variedade dos mapas pela análise de alcance expressivo~\cite{smith2010}.
 
 \section*{Agradecimentos}
-[Inclua aqui os agradecimentos completos: agências de fomento, número de processo/bolsa, colaboradores e instituições de apoio.] Os experimentos em hardware quântico usaram o plano gratuito da IBM Quantum.
+[Inclua aqui os agradecimentos completos: agências de fomento, número de processo/bolsa, colaboradores e instituições de apoio.]
 
 \section*{Declaração de Uso de Inteligência Artificial}
-Foram utilizadas ferramentas de IA generativa: Perplexity e Claude (Anthropic) na busca de artigos e na pesquisa geral sobre o tema; Claude no apoio à implementação do código dos experimentos e à execução e organização dos resultados; e o Google Antigravity na geração das texturas do tileset da Figura~\ref{fig:ilustracao}: o modelo de agente Gemini 4 estruturou os prompts de consistência visual, e as imagens, de 1024$\times$1024, foram geradas pela ferramenta nativa de geração de imagens do Antigravity, que usa o modelo de imagem do Google Gemini; a ferramenta não informa a versão exata desse modelo. Os autores definiram o problema e as questões de pesquisa, escolheram os experimentos, revisaram o texto e os resultados e conferiram as referências. Os autores assumem total responsabilidade pela precisão, originalidade e integridade científica do trabalho.
+Foram utilizadas ferramentas de IA generativa: Perplexity e Claude (Anthropic) na busca de artigos e na pesquisa geral sobre o tema; Claude no apoio à implementação do código dos experimentos e à execução e organização dos resultados; e o Antigravity, com agente Gemini e a ferramenta \texttt{generate\_image} do Google, na geração das texturas do tileset da Figura~\ref{fig:ilustracao}, sem versão exata do modelo de imagem informada. Os autores definiram o problema e as questões de pesquisa, escolheram os experimentos, revisaram o texto e os resultados e conferiram as referências. Os autores assumem total responsabilidade pela precisão, originalidade e integridade científica do trabalho.
 
 \bibliographystyle{ACM-Reference-Format}
 \begin{thebibliography}{99}
@@ -273,7 +273,7 @@ Foram utilizadas ferramentas de IA generativa: Perplexity e Claude (Anthropic) n
 \bibitem{student1908} Student. 1908. The probable error of a mean. \textit{Biometrika} 6, 1 (1908), 1--25. DOI:10.1093/biomet/6.1.1.
 \bibitem{vonneumann1951} J. von Neumann. 1951. Various techniques used in connection with random digits. In \textit{Monte Carlo Method}. National Bureau of Standards Applied Mathematics Series 12 (1951), 36--38.
 \bibitem{wilson1927} E. B. Wilson. 1927. Probable inference, the law of succession, and statistical inference. \textit{Journal of the American Statistical Association} 22, 158 (1927), 209--212. DOI:10.2307/2276774.
-\bibitem{wootton2020} J. R. Wootton. 2020. A quantum procedure for map generation. In \textit{Proc. IEEE Conference on Games (CoG)}. 73--80. DOI:10.1109/CoG47356.2020.9231571.
+\bibitem{wootton2020} J. R. Wootton. 2020. A quantum procedure for map generation. In \textit{Proc. IEEE CoG}. 73--80. DOI:10.1109/CoG47356.2020.9231571.
 \end{thebibliography}
 
 \end{document}

@@ -90,7 +90,7 @@ As contribuições são cinco: (i) avaliação com margens de erro e repetiçõe
 
 \begin{figure*}[t]
   \centering
-  \includegraphics[width=0.5\textwidth]{figura_ilustracao_wfc.png}
+  \includegraphics[width=0.45\textwidth]{figura_ilustracao_wfc.png}
   \caption{Como o WFC funciona. (a) Peças e regras de vizinhança. (b) No início, cada casa pode receber várias peças; escolhe-se a casa com menos opções. (c) Uma peça é sorteada para essa casa, e as casas vizinhas perdem as opções que deixaram de ser permitidas. (d) Sala de masmorra 12$\times$8 gerada por WFC, com peças de parede, piso e baús; exemplo ilustrativo, fora das medições. Texturas do tileset geradas com IA no Antigravity. Fonte: elaborado pelos autores.}
   \label{fig:ilustracao}
 \end{figure*}
@@ -136,7 +136,7 @@ Cada circuito pequeno foi enviado 8 vezes a cada chip, como mostra a Tabela~\ref
 
 \begin{figure}[t]
   \centering
-  \includegraphics[width=\columnwidth]{figura_validos_por_grid.pdf}
+  \includegraphics[width=0.9\columnwidth]{figura_validos_por_grid.pdf}
   \caption{Taxa de mapas válidos por tamanho de mapa e ambiente. Em 2$\times$2 e 2$\times$3, os chips mostram a média de 8 jobs, com barras de IC95 $t$ entre jobs; em 3$\times$3 e 4$\times$4, um job no Kingston, com IC de Wilson das 1000 medições. Os simuladores mostram a média de 5 rodadas, com IC95.}
   \label{fig:validos}
 \end{figure}
@@ -167,7 +167,7 @@ No 4$\times$4 do Kingston, foram medidos 6,4\% de mapas válidos na costa e 0,1\
 
 \begin{figure}[t]
   \centering
-  \includegraphics[width=0.78\columnwidth]{figura_modelo_ruido.pdf}
+  \includegraphics[width=0.72\columnwidth]{figura_modelo_ruido.pdf}
   \caption{Válidos reais divididos pelos válidos ideais, em função das portas de 2 qubits, com todos os pontos de chip real em escala log; a cor indica o conjunto de regras e o símbolo, o chip. As retas são o ajuste $e^{-\varepsilon G}$ de cada conjunto.}
   \label{fig:modelo}
 \end{figure}
@@ -176,14 +176,14 @@ No 4$\times$4 do Kingston, foram medidos 6,4\% de mapas válidos na costa e 0,1\
 
 \begin{figure}[t]
   \centering
-  \includegraphics[width=0.78\columnwidth]{figura_grids_maiores.pdf}
+  \includegraphics[width=0.72\columnwidth]{figura_grids_maiores.pdf}
   \caption{Esquerda: mapas válidos do QWFC ideal e previsão para chip pelo modelo de ruído, em pontilhado, com portas extrapoladas e não medidas; o CWFC com propagação ficou em 100\% nos testes. Direita: tempo por mapa do CWFC.}
   \label{fig:grandes}
 \end{figure}
 
 \begin{figure*}[t]
   \centering
-  \includegraphics[width=0.45\textwidth]{figura_unity.png}
+  \includegraphics[width=0.35\textwidth]{figura_unity.png}
   \caption{Capturas do protótipo em Unity 6, com 13 peças, mapas de 26$\times$26 e semente 1. (a, c) CWFC, sem casas erradas. (b, d) Ordem fixa no protótipo clássico, que segue o modelo do QWFC ideal sem executar circuito, com 49 e 2 casas erradas marcadas por cones vermelhos. Casa errada é uma casa que viola uma regra de vizinhança com alguma vizinha.}
   \label{fig:unity}
 \end{figure*}
@@ -195,7 +195,7 @@ No 4$\times$4 do Kingston, foram medidos 6,4\% de mapas válidos na costa e 0,1\
 O HWFC condicionado foi executado no Kingston. Como o plano gratuito não permite sessões, os 289 contextos de borda possíveis foram enumerados e um circuito de bloco 2$\times$2 foi enviado para cada um, de uma vez, com 100 medições cada, num total de 28\,900 medições por conjunto. Nenhum bloco é descartado. Os mapas foram montados depois: cada bloco sorteia, com reposição, uma das 100 medições do circuito cujo contexto coincide com o dos blocos já escolhidos. Os 1000 mapas reaproveitam essas medições, então a incerteza real é maior que a de 1000 amostras independentes, e esse número não mede o custo físico de 28\,900 medições. O resultado foi de 20,9\% na costa e 6,9\% no direcional. O intervalo de 95\% por \emph{bootstrap}, com 100 réplicas que reamostram as 100 medições de cada contexto e remontam 1000 mapas, vai de 17,8\% a 25,7\% e de 5,4\% a 10,0\%; ele cobre a incerteza das medições por contexto, não a variação entre dias. Na costa, a taxa supera a do QWFC 4$\times$4 direto, mas com 28\,900 medições e montagem clássica, contra 1000. Ainda fica longe do CWFC, com todos os mapas válidos nos testes e cerca de 2~ms por mapa. Assim, Q3 é sustentada só em parte.
 
 \begin{table}[t]
-  \caption{HWFC 4$\times$4. Em A, taxa de conclusão por tentativa, com mapas aceitos todos válidos; em B e C, fração de mapas válidos. A a C usam 2000 montagens por célula. Em D, 1000 mapas reutilizam 100 medições por contexto, e não são 1000 execuções independentes.}
+  \caption{HWFC 4$\times$4. Em A, taxa de conclusão por tentativa, com mapas aceitos todos válidos; em B e C, fração de mapas válidos. A a C usam 2000 montagens por célula. D reutiliza medições; ver o texto.}
   \label{tab:hwfc}
   \centering\footnotesize\setlength{\tabcolsep}{3pt}
   \begin{tabular}{llccc}
@@ -218,14 +218,14 @@ O HWFC condicionado foi executado no Kingston. Como o plano gratuito não permit
 \section{Discussão}\label{sec:discussao}
 O QWFC carrega corretamente a distribuição de um gerador de ordem fixa, que não propaga restrições, ao contrário do WFC clássico. O modelo exponencial descreve a tendência entre circuitos, e a poda é consistente com ele; porém o teste de dose-resposta mostra que o número de portas não é uma causa isolada, a supressão de erro automática não ajudou e a correção de leitura quase não ajuda. O Unity mostra o mesmo efeito em escala de jogo, e propagar só as casas obrigatórias antes do sorteio bastou com essas 13 peças. Para o QWFC, isso sugere podar os domínios antes de montar o circuito.
 
-O HWFC por costura serve de alerta. Nele, quem garante a validade é o filtro clássico. A versão condicionada de Heese melhora a costa no chip, mas ainda perde para o CWFC.
+No HWFC por costura, quem garante a validade é o filtro clássico. A versão condicionada de Heese melhora a costa no chip, mas ainda perde para o CWFC.
 
-\emph{Limitações.} Os mapas em chip vão até 4$\times$4, e os de 3$\times$3 e 4$\times$4 vêm de um único envio. As previsões acima disso usam portas extrapoladas. Um mapa válido respeita as regras locais, mas a jogabilidade não foi avaliada em chip; no simulador, em 300 mapas dungeon8 10$\times$10 do CWFC, só 27\% têm o chão, com baús e pontes, em uma única região conexa, pela vizinhança de 4. A igualdade com o circuito foi verificada só no Python, e a pré-propagação não deve bastar em regras que travam sozinhas, o que não foi testado. O custo foi medido em medições e portas, não em tempo de fila nem em preço. No Kingston, o custo esperado estimado por mapa 4$\times$4 válido é de cerca de 16 medições na costa e de 1000 no direcional, nas condições daquela execução e com incerteza alta, pois houve 1 sucesso em 1000; medições e milissegundos medem recursos diferentes, e o CWFC leva cerca de 2~ms. O código, os dados brutos e as sementes estão em \url{https://anonymous.4open.science/r/qwfc-pcg-cotb2027-F308}, uma cópia anonimizada para a avaliação cega.
+\emph{Limitações.} Os mapas em chip vão até 4$\times$4, e os de 3$\times$3 e 4$\times$4 vêm de um único envio. As previsões acima disso usam portas extrapoladas. Um mapa válido respeita as regras locais, mas a jogabilidade não foi avaliada em chip; no simulador, em 300 mapas dungeon8 10$\times$10 do CWFC, só 27\% têm o chão, com baús e pontes, em uma única região conexa, pela vizinhança de 4. A igualdade com o circuito foi verificada só no Python, e a pré-propagação não deve bastar em regras que travam sozinhas, o que não foi testado. O custo foi medido em medições e portas, não em tempo de fila nem em preço. O custo esperado estimado por mapa 4$\times$4 válido no Kingston, nas condições daquela execução, é de cerca de 16 medições na costa e 1000 no direcional, com incerteza alta (1 sucesso em 1000); medições e milissegundos medem recursos diferentes. O código, os dados brutos e as sementes estão em \url{https://anonymous.4open.science/r/qwfc-pcg-cotb2027-F308}, uma cópia anonimizada para a avaliação cega.
 
 \section{Conclusões e Trabalhos Futuros}\label{sec:conclusao}
 Em simulador ideal, o QWFC reproduz o gerador clássico de mesma ordem. Em chips IBM reais, a fração de mapas válidos cai de 52--76\% em 2$\times$2 para menos de 7\% em 4$\times$4, acompanhando um decaimento exponencial com o número de portas de 2 qubits, que não é uma causa isolada. No mesmo job, as compilações mudaram a taxa em 3,6 a 7,7 pontos percentuais, a variação entre execuções em cerca de 10, e o erro de leitura quase não pesa. Podar os estados impossíveis reduz as portas e eleva a validade em até 12 pontos percentuais. No WFC clássico com propagação, todos os mapas testados até 10$\times$10 foram válidos, o que é observação, não garantia. No Unity, a ordem fixa falha com casas obrigatórias, mas propagá-las antes do sorteio dá 100\% de mapas válidos. Não há indício de vantagem quântica nos tamanhos testados.
 
-\textbf{Trabalhos futuros.}\label{sec:trabalhos_futuros} Como próximos passos, propõe-se executar o HWFC condicionado com sessões e em mais chips. Também se propõe comparar com o WFC aninhado~\cite{nie2024}, medir o tempo até a solução~\cite{koch2026} e analisar a variedade dos mapas pela análise de alcance expressivo~\cite{smith2010}.
+\textbf{Trabalhos futuros.}\label{sec:trabalhos_futuros} Propõe-se executar o HWFC condicionado com sessões e em mais chips, comparar com o WFC aninhado~\cite{nie2024}, medir o tempo até a solução~\cite{koch2026} e analisar a variedade dos mapas pela análise de alcance expressivo~\cite{smith2010}.
 
 \section*{Agradecimentos}
 Agradecimentos omitidos para fins de avaliação cega.

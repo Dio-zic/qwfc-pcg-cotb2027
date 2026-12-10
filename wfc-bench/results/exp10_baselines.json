@@ -1,0 +1,200 @@
+[
+ {
+  "tileset": "costa",
+  "grid": "2x2",
+  "mapas_possiveis": 256,
+  "mapas_validos": 54.0,
+  "fracao_valida_uniforme": 0.2109375,
+  "p_sucesso_rejeicao": 0.19907407407407407,
+  "tentativas_rejeicao": 5.023255813953488,
+  "iteracoes_grover": 1.7100664402158188,
+  "qubits_grover": 8
+ },
+ {
+  "tileset": "costa",
+  "grid": "2x3",
+  "mapas_possiveis": 4096,
+  "mapas_validos": 302.0,
+  "fracao_valida_uniforme": 0.07373046875,
+  "p_sucesso_rejeicao": 0.06691529492455418,
+  "tentativas_rejeicao": 14.944266495836002,
+  "iteracoes_grover": 2.8924534869956617,
+  "qubits_grover": 12
+ },
+ {
+  "tileset": "costa",
+  "grid": "3x3",
+  "mapas_possiveis": 262144,
+  "mapas_validos": 3682.0,
+  "fracao_valida_uniforme": 0.01404571533203125,
+  "p_sucesso_rejeicao": 0.01213372580399329,
+  "tentativas_rejeicao": 82.41491658488717,
+  "iteracoes_grover": 6.627014948980899,
+  "qubits_grover": 18
+ },
+ {
+  "tileset": "costa",
+  "grid": "4x4",
+  "mapas_possiveis": 4294967296,
+  "mapas_validos": 1209830.0,
+  "fracao_valida_uniforme": 0.0002816854976117611,
+  "p_sucesso_rejeicao": 0.00022255547022135728,
+  "tentativas_rejeicao": 4493.261832681011,
+  "iteracoes_grover": 46.795882008056225,
+  "qubits_grover": 32
+ },
+ {
+  "tileset": "costa",
+  "grid": "5x5",
+  "mapas_possiveis": 1125899906842624,
+  "mapas_validos": 1909172038.0,
+  "fracao_valida_uniforme": 1.6956854036465074e-06,
+  "p_sucesso_rejeicao": 1.2607627745858126e-06,
+  "tentativas_rejeicao": 793170.6266696535,
+  "iteracoes_grover": 603.138762325391,
+  "qubits_grover": 50
+ },
+ {
+  "tileset": "direcional",
+  "grid": "2x2",
+  "mapas_possiveis": 256,
+  "mapas_validos": 33.0,
+  "fracao_valida_uniforme": 0.12890625,
+  "p_sucesso_rejeicao": 0.12890625,
+  "tentativas_rejeicao": 7.757575757575758,
+  "iteracoes_grover": 2.1875243404182076,
+  "qubits_grover": 8
+ },
+ {
+  "tileset": "direcional",
+  "grid": "2x3",
+  "mapas_possiveis": 4096,
+  "mapas_validos": 119.0,
+  "fracao_valida_uniforme": 0.029052734375,
+  "p_sucesso_rejeicao": 0.029052734375,
+  "tentativas_rejeicao": 34.42016806722689,
+  "iteracoes_grover": 4.607829222113014,
+  "qubits_grover": 12
+ },
+ {
+  "tileset": "direcional",
+  "grid": "3x3",
+  "mapas_possiveis": 262144,
+  "mapas_validos": 563.0,
+  "fracao_valida_uniforme": 0.002147674560546875,
+  "p_sucesso_rejeicao": 0.002147674560546875,
+  "tentativas_rejeicao": 465.61989342806396,
+  "iteracoes_grover": 16.947500091112957,
+  "qubits_grover": 18
+ },
+ {
+  "tileset": "direcional",
+  "grid": "4x4",
+  "mapas_possiveis": 4294967296,
+  "mapas_validos": 22403.0,
+  "fracao_valida_uniforme": 5.216104909777641e-06,
+  "p_sucesso_rejeicao": 5.216104909777641e-06,
+  "tentativas_rejeicao": 191713.935455073,
+  "iteracoes_grover": 343.8877634052233,
+  "qubits_grover": 32
+ },
+ {
+  "tileset": "direcional",
+  "grid": "5x5",
+  "mapas_possiveis": 1125899906842624,
+  "mapas_validos": 1853402.0,
+  "fracao_valida_uniforme": 1.6461516594290515e-09,
+  "p_sucesso_rejeicao": 1.6461516594290515e-09,
+  "tentativas_rejeicao": 607477442.4774679,
+  "iteracoes_grover": 19357.75367882035,
+  "qubits_grover": 50
+ },
+ {
+  "tileset": "costa8",
+  "grid": "2x2",
+  "mapas_possiveis": 4096,
+  "mapas_validos": 130.0,
+  "fracao_valida_uniforme": 0.03173828125,
+  "p_sucesso_rejeicao": 0.03483771576625469,
+  "tentativas_rejeicao": 28.704522613065322,
+  "iteracoes_grover": 4.408574448363164,
+  "qubits_grover": 12
+ },
+ {
+  "tileset": "costa8",
+  "grid": "2x3",
+  "mapas_possiveis": 262144,
+  "mapas_validos": 786.0,
+  "fracao_valida_uniforme": 0.00299835205078125,
+  "p_sucesso_rejeicao": 0.003607145010295623,
+  "tentativas_rejeicao": 277.2275572913675,
+  "iteracoes_grover": 14.343283065374028,
+  "qubits_grover": 18
+ },
+ {
+  "tileset": "costa8",
+  "grid": "3x3",
+  "mapas_possiveis": 134217728,
+  "mapas_validos": 10342.0,
+  "fracao_valida_uniforme": 7.705390453338623e-05,
+  "p_sucesso_rejeicao": 0.0001142591420284297,
+  "tentativas_rejeicao": 8752.034911580049,
+  "iteracoes_grover": 89.473114706328,
+  "qubits_grover": 27
+ },
+ {
+  "tileset": "costa8",
+  "grid": "4x4",
+  "mapas_possiveis": 281474976710656,
+  "mapas_validos": 3971146.0,
+  "fracao_valida_uniforme": 1.4108344714713894e-08,
+  "p_sucesso_rejeicao": 3.89021830320348e-08,
+  "tentativas_rejeicao": 25705498.305237252,
+  "iteracoes_grover": 6612.289355582362,
+  "qubits_grover": 48
+ },
+ {
+  "tileset": "direcional8",
+  "grid": "2x2",
+  "mapas_possiveis": 4096,
+  "mapas_validos": 97.0,
+  "fracao_valida_uniforme": 0.023681640625,
+  "p_sucesso_rejeicao": 0.023681640625,
+  "tentativas_rejeicao": 42.22680412371134,
+  "iteracoes_grover": 5.103686485174954,
+  "qubits_grover": 12
+ },
+ {
+  "tileset": "direcional8",
+  "grid": "2x3",
+  "mapas_possiveis": 262144,
+  "mapas_validos": 467.0,
+  "fracao_valida_uniforme": 0.001781463623046875,
+  "p_sucesso_rejeicao": 0.001781463623046875,
+  "tentativas_rejeicao": 561.3361884368309,
+  "iteracoes_grover": 18.60807303948825,
+  "qubits_grover": 18
+ },
+ {
+  "tileset": "direcional8",
+  "grid": "3x3",
+  "mapas_possiveis": 134217728,
+  "mapas_validos": 2629.0,
+  "fracao_valida_uniforme": 1.9587576389312744e-05,
+  "p_sucesso_rejeicao": 1.9587576389312744e-05,
+  "tentativas_rejeicao": 51052.76835298593,
+  "iteracoes_grover": 177.459612874385,
+  "qubits_grover": 27
+ },
+ {
+  "tileset": "direcional8",
+  "grid": "4x4",
+  "mapas_possiveis": 281474976710656,
+  "mapas_validos": 130654.0,
+  "fracao_valida_uniforme": 4.6417625299000065e-10,
+  "p_sucesso_rejeicao": 4.6417625299000065e-10,
+  "tentativas_rejeicao": 2154354070.3740873,
+  "iteracoes_grover": 36454.27136707445,
+  "qubits_grover": 48
+ }
+]

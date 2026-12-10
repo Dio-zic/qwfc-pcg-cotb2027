@@ -1,0 +1,486 @@
+{
+ "job_id": "dbq85m0ou4as73cuog4g",
+ "backend": "ibm_kingston",
+ "casos": [
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 357
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    22,
+    23
+   ],
+   "portas_2q": 142,
+   "tipo_2q": "cz",
+   "profundidade": 344
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    50,
+    51,
+    58,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "portas_2q": 330,
+   "tipo_2q": "cz",
+   "profundidade": 600
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "portas_2q": 282,
+   "tipo_2q": "cz",
+   "profundidade": 682
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 357
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 148,
+   "tipo_2q": "cz",
+   "profundidade": 339
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    38,
+    48,
+    49,
+    50,
+    51,
+    52,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "portas_2q": 265,
+   "tipo_2q": "cz",
+   "profundidade": 629
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    37
+   ],
+   "portas_2q": 291,
+   "tipo_2q": "cz",
+   "profundidade": 684
+  },
+  {
+   "semente": 3,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 152,
+   "tipo_2q": "cz",
+   "profundidade": 363
+  },
+  {
+   "semente": 3,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    22,
+    23
+   ],
+   "portas_2q": 144,
+   "tipo_2q": "cz",
+   "profundidade": 350
+  },
+  {
+   "semente": 3,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    38,
+    47,
+    48,
+    49,
+    50,
+    51,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "portas_2q": 303,
+   "tipo_2q": "cz",
+   "profundidade": 593
+  },
+  {
+   "semente": 3,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    79
+   ],
+   "portas_2q": 317,
+   "tipo_2q": "cz",
+   "profundidade": 605
+  },
+  {
+   "semente": 4,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 357
+  },
+  {
+   "semente": 4,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    16,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 139,
+   "tipo_2q": "cz",
+   "profundidade": 381
+  },
+  {
+   "semente": 4,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    37
+   ],
+   "portas_2q": 301,
+   "tipo_2q": "cz",
+   "profundidade": 621
+  },
+  {
+   "semente": 4,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    38,
+    47,
+    48,
+    49,
+    50,
+    51,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "portas_2q": 283,
+   "tipo_2q": "cz",
+   "profundidade": 595
+  },
+  {
+   "semente": 5,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    16,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 155,
+   "tipo_2q": "cz",
+   "profundidade": 344
+  },
+  {
+   "semente": 5,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    2,
+    3,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 347
+  },
+  {
+   "semente": 5,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    57,
+    58,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    78
+   ],
+   "portas_2q": 290,
+   "tipo_2q": "cz",
+   "profundidade": 625
+  },
+  {
+   "semente": 5,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    58,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    79
+   ],
+   "portas_2q": 280,
+   "tipo_2q": "cz",
+   "profundidade": 642
+  },
+  {
+   "semente": 6,
+   "tileset": "costa",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    22,
+    23
+   ],
+   "portas_2q": 148,
+   "tipo_2q": "cz",
+   "profundidade": 358
+  },
+  {
+   "semente": 6,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "qubits_fisicos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    22,
+    23
+   ],
+   "portas_2q": 144,
+   "tipo_2q": "cz",
+   "profundidade": 355
+  },
+  {
+   "semente": 6,
+   "tileset": "costa",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    57,
+    58,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    78
+   ],
+   "portas_2q": 292,
+   "tipo_2q": "cz",
+   "profundidade": 631
+  },
+  {
+   "semente": 6,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "qubits_fisicos": [
+    49,
+    50,
+    51,
+    52,
+    58,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "portas_2q": 292,
+   "tipo_2q": "cz",
+   "profundidade": 663
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "chip": "ibm_kingston",
+  "tileset": "costa",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.763125,
+  "tvd_so_validos": 0.17019408414757253,
+  "tvd_reparado": 0.1697751937984496,
+  "casas_alteradas_por_mapa": 0.268625
+ },
+ {
+  "chip": "ibm_kingston",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.6515,
+  "tvd_so_validos": 0.14499755808274611,
+  "tvd_reparado": 0.17693560606060607,
+  "casas_alteradas_por_mapa": 0.398375
+ },
+ {
+  "chip": "ibm_kingston",
+  "tileset": "costa",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.550125,
+  "tvd_so_validos": 0.38406171446970366,
+  "tvd_reparado": 0.3153959801409353,
+  "casas_alteradas_por_mapa": 0.596375
+ },
+ {
+  "chip": "ibm_kingston",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.43375,
+  "tvd_so_validos": 0.2664131935194827,
+  "tvd_reparado": 0.23301365546218486,
+  "casas_alteradas_por_mapa": 0.798625
+ },
+ {
+  "chip": "ibm_marrakesh",
+  "tileset": "costa",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.68525,
+  "tvd_so_validos": 0.21231853932107617,
+  "tvd_reparado": 0.21580523255813952,
+  "casas_alteradas_por_mapa": 0.361
+ },
+ {
+  "chip": "ibm_marrakesh",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.5155,
+  "tvd_so_validos": 0.13708373747171032,
+  "tvd_reparado": 0.17395454545454547,
+  "casas_alteradas_por_mapa": 0.572875
+ },
+ {
+  "chip": "ibm_marrakesh",
+  "tileset": "costa",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.537125,
+  "tvd_so_validos": 0.3492044193936535,
+  "tvd_reparado": 0.2875760730301089,
+  "casas_alteradas_por_mapa": 0.606875
+ },
+ {
+  "chip": "ibm_marrakesh",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.24,
+  "tvd_so_validos": 0.20788690476190477,
+  "tvd_reparado": 0.24609873949579833,
+  "casas_alteradas_por_mapa": 1.175
+ },
+ {
+  "chip": "ibm_fez",
+  "tileset": "costa",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.694,
+  "tvd_so_validos": 0.21864039496905927,
+  "tvd_reparado": 0.2162858527131783,
+  "casas_alteradas_por_mapa": 0.34925
+ },
+ {
+  "chip": "ibm_fez",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "jobs": 8,
+  "validos_brutos": 0.5655,
+  "tvd_so_validos": 0.12862712000643034,
+  "tvd_reparado": 0.17695454545454545,
+  "casas_alteradas_por_mapa": 0.506625
+ },
+ {
+  "chip": "ibm_fez",
+  "tileset": "costa",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.441375,
+  "tvd_so_validos": 0.40191823459498743,
+  "tvd_reparado": 0.32666920243433695,
+  "casas_alteradas_por_mapa": 0.779125
+ },
+ {
+  "chip": "ibm_fez",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "jobs": 8,
+  "validos_brutos": 0.25175,
+  "tvd_so_validos": 0.2713776672535946,
+  "tvd_reparado": 0.2974968487394958,
+  "casas_alteradas_por_mapa": 1.119625
+ }
+]

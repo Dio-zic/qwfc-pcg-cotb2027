@@ -1,0 +1,174 @@
+{
+ "grandes": [
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "metodo": "QWFC chip real",
+   "amostras": 1000,
+   "taxa_validos": 0.24,
+   "mapas_unicos_validos": 184,
+   "tvd_era_ref": 0.37033333333333335
+  },
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "metodo": "QWFC ideal (amostrado)",
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1149,
+   "tvd_era_ref": 0.0
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "metodo": "QWFC chip real",
+   "amostras": 1000,
+   "taxa_validos": 0.092,
+   "mapas_unicos_validos": 84,
+   "tvd_era_ref": 0.1990268403704285
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "metodo": "QWFC ideal (amostrado)",
+   "amostras": 2000,
+   "taxa_validos": 0.831,
+   "mapas_unicos_validos": 494,
+   "tvd_era_ref": 0.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "QWFC chip real",
+   "amostras": 1000,
+   "taxa_validos": 0.064,
+   "mapas_unicos_validos": 64,
+   "tvd_era_ref": 0.5427500000000001
+  },
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "QWFC ideal (amostrado)",
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1965,
+   "tvd_era_ref": 0.0
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "QWFC chip real",
+   "amostras": 1000,
+   "taxa_validos": 0.001,
+   "mapas_unicos_validos": 1,
+   "tvd_era_ref": 0.8409785932721713
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "QWFC ideal (amostrado)",
+   "amostras": 2000,
+   "taxa_validos": 0.654,
+   "mapas_unicos_validos": 1226,
+   "tvd_era_ref": 0.0
+  }
+ ],
+ "hwfc": [
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ideal)",
+   "blocos_2x2_validos": 1.0,
+   "contradicoes_costura": 0.0,
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1965,
+   "tvd_era_ref": 0.09250000000000001,
+   "taxa_validos_final": 1.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_kingston)",
+   "blocos_2x2_validos": 0.758,
+   "contradicoes_costura": 0.0,
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1964,
+   "tvd_era_ref": 0.114,
+   "taxa_validos_final": 1.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_marrakesh)",
+   "blocos_2x2_validos": 0.701,
+   "contradicoes_costura": 0.0,
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1957,
+   "tvd_era_ref": 0.1275,
+   "taxa_validos_final": 1.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_kingston (job do Exp. 5))",
+   "blocos_2x2_validos": 0.721,
+   "contradicoes_costura": 0.0,
+   "amostras": 2000,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1944,
+   "tvd_era_ref": 0.11650000000000002,
+   "taxa_validos_final": 1.0
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ideal)",
+   "blocos_2x2_validos": 0.943,
+   "contradicoes_costura": 0.045,
+   "amostras": 1910,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1546,
+   "tvd_era_ref": 0.11840386185695757,
+   "taxa_validos_final": 0.955
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_kingston)",
+   "blocos_2x2_validos": 0.663,
+   "contradicoes_costura": 0.06,
+   "amostras": 1880,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1571,
+   "tvd_era_ref": 0.10587546359554947,
+   "taxa_validos_final": 0.94
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_marrakesh)",
+   "blocos_2x2_validos": 0.607,
+   "contradicoes_costura": 0.056,
+   "amostras": 1888,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1541,
+   "tvd_era_ref": 0.1165302830041984,
+   "taxa_validos_final": 0.944
+  },
+  {
+   "tileset": "direcional",
+   "grid": "4x4",
+   "metodo": "HWFC (blocos de ibm_kingston (job do Exp. 5))",
+   "blocos_2x2_validos": 0.645,
+   "contradicoes_costura": 0.067,
+   "amostras": 1866,
+   "taxa_validos": 1.0,
+   "mapas_unicos_validos": 1470,
+   "tvd_era_ref": 0.17106453484370235,
+   "taxa_validos_final": 0.933
+  }
+ ]
+}

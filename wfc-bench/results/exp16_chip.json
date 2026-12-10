@@ -1,0 +1,636 @@
+[
+ {
+  "parte": "A",
+  "semente": 1,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 150,
+  "tipo_2q": "cz",
+  "profundidade": 358,
+  "taxa_validos": 0.78
+ },
+ {
+  "parte": "A",
+  "semente": 1,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 142,
+  "tipo_2q": "cz",
+  "profundidade": 338,
+  "taxa_validos": 0.648
+ },
+ {
+  "parte": "A",
+  "semente": 1,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 330,
+  "tipo_2q": "cz",
+  "profundidade": 612,
+  "taxa_validos": 0.567
+ },
+ {
+  "parte": "A",
+  "semente": 1,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 282,
+  "tipo_2q": "cz",
+  "profundidade": 677,
+  "taxa_validos": 0.415
+ },
+ {
+  "parte": "A",
+  "semente": 2,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 150,
+  "tipo_2q": "cz",
+  "profundidade": 358,
+  "taxa_validos": 0.762
+ },
+ {
+  "parte": "A",
+  "semente": 2,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 148,
+  "tipo_2q": "cz",
+  "profundidade": 343,
+  "taxa_validos": 0.692
+ },
+ {
+  "parte": "A",
+  "semente": 2,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 265,
+  "tipo_2q": "cz",
+  "profundidade": 631,
+  "taxa_validos": 0.586
+ },
+ {
+  "parte": "A",
+  "semente": 2,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 291,
+  "tipo_2q": "cz",
+  "profundidade": 676,
+  "taxa_validos": 0.4
+ },
+ {
+  "parte": "A",
+  "semente": 3,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 152,
+  "tipo_2q": "cz",
+  "profundidade": 367,
+  "taxa_validos": 0.764
+ },
+ {
+  "parte": "A",
+  "semente": 3,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 144,
+  "tipo_2q": "cz",
+  "profundidade": 345,
+  "taxa_validos": 0.687
+ },
+ {
+  "parte": "A",
+  "semente": 3,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 303,
+  "tipo_2q": "cz",
+  "profundidade": 594,
+  "taxa_validos": 0.561
+ },
+ {
+  "parte": "A",
+  "semente": 3,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 317,
+  "tipo_2q": "cz",
+  "profundidade": 590,
+  "taxa_validos": 0.402
+ },
+ {
+  "parte": "A",
+  "semente": 4,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 150,
+  "tipo_2q": "cz",
+  "profundidade": 358,
+  "taxa_validos": 0.785
+ },
+ {
+  "parte": "A",
+  "semente": 4,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 139,
+  "tipo_2q": "cz",
+  "profundidade": 380,
+  "taxa_validos": 0.627
+ },
+ {
+  "parte": "A",
+  "semente": 4,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 301,
+  "tipo_2q": "cz",
+  "profundidade": 617,
+  "taxa_validos": 0.556
+ },
+ {
+  "parte": "A",
+  "semente": 4,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 283,
+  "tipo_2q": "cz",
+  "profundidade": 594,
+  "taxa_validos": 0.457
+ },
+ {
+  "parte": "A",
+  "semente": 5,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 155,
+  "tipo_2q": "cz",
+  "profundidade": 350,
+  "taxa_validos": 0.754
+ },
+ {
+  "parte": "A",
+  "semente": 5,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 150,
+  "tipo_2q": "cz",
+  "profundidade": 352,
+  "taxa_validos": 0.667
+ },
+ {
+  "parte": "A",
+  "semente": 5,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 290,
+  "tipo_2q": "cz",
+  "profundidade": 627,
+  "taxa_validos": 0.592
+ },
+ {
+  "parte": "A",
+  "semente": 5,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 280,
+  "tipo_2q": "cz",
+  "profundidade": 640,
+  "taxa_validos": 0.388
+ },
+ {
+  "parte": "A",
+  "semente": 6,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 148,
+  "tipo_2q": "cz",
+  "profundidade": 357,
+  "taxa_validos": 0.731
+ },
+ {
+  "parte": "A",
+  "semente": 6,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 144,
+  "tipo_2q": "cz",
+  "profundidade": 352,
+  "taxa_validos": 0.651
+ },
+ {
+  "parte": "A",
+  "semente": 6,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 292,
+  "tipo_2q": "cz",
+  "profundidade": 631,
+  "taxa_validos": 0.568
+ },
+ {
+  "parte": "A",
+  "semente": 6,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 292,
+  "tipo_2q": "cz",
+  "profundidade": 663,
+  "taxa_validos": 0.39
+ },
+ {
+  "parte": "A",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 148,
+  "tipo_2q": "cz",
+  "profundidade": 357,
+  "taxa_validos": 0.74
+ },
+ {
+  "parte": "A",
+  "semente": 2026,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 144,
+  "tipo_2q": "cz",
+  "profundidade": 352,
+  "taxa_validos": 0.651
+ },
+ {
+  "parte": "A",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 301,
+  "tipo_2q": "cz",
+  "profundidade": 590,
+  "taxa_validos": 0.544
+ },
+ {
+  "parte": "A",
+  "semente": 2026,
+  "tileset": "direcional",
+  "grid": "2x3",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 0,
+  "portas_2q": 277,
+  "tipo_2q": "cz",
+  "profundidade": 653,
+  "taxa_validos": 0.465
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 50,
+  "portas_2q": 198,
+  "taxa_validos": 0.717
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 100,
+  "portas_2q": 248,
+  "taxa_validos": 0.709
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 200,
+  "portas_2q": 348,
+  "taxa_validos": 0.676
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 50,
+  "portas_2q": 194,
+  "taxa_validos": 0.596
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 100,
+  "portas_2q": 244,
+  "taxa_validos": 0.557
+ },
+ {
+  "parte": "B",
+  "semente": 2026,
+  "tileset": "direcional",
+  "grid": "2x2",
+  "cod": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "extra": 200,
+  "portas_2q": 344,
+  "taxa_validos": 0.521
+ },
+ {
+  "parte": "C_melhor",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "extra": 0,
+  "portas_2q": 126,
+  "tipo_2q": "cz",
+  "profundidade": 273,
+  "taxa_validos": 0.803
+ },
+ {
+  "parte": "C_melhor",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "extra": 0,
+  "portas_2q": 232,
+  "tipo_2q": "cz",
+  "profundidade": 510,
+  "taxa_validos": 0.653
+ },
+ {
+  "parte": "C_pior",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x2",
+  "cod": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "extra": 0,
+  "portas_2q": 148,
+  "tipo_2q": "cz",
+  "profundidade": 355,
+  "taxa_validos": 0.722
+ },
+ {
+  "parte": "C_pior",
+  "semente": 2026,
+  "tileset": "costa",
+  "grid": "2x3",
+  "cod": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "extra": 0,
+  "portas_2q": 301,
+  "tipo_2q": "cz",
+  "profundidade": 598,
+  "taxa_validos": 0.492
+ }
+]

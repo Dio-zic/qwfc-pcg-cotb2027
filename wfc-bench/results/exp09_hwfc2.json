@@ -1,0 +1,258 @@
+[
+ {
+  "tileset": "costa",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 1.0,
+  "taxa_validos": 1.0,
+  "mapas_unicos_validos": 1946,
+  "tvd_era_ref": 0.10450000000000001
+ },
+ {
+  "tileset": "costa",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 1.0,
+  "taxa_validos": 0.101,
+  "mapas_unicos_validos": 201,
+  "tvd_era_ref": 0.15536633663366337
+ },
+ {
+  "tileset": "costa",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 1.0,
+  "taxa_validos": 0.106,
+  "mapas_unicos_validos": 212,
+  "tvd_era_ref": 0.19800943396226414
+ },
+ {
+  "tileset": "costa",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.7584,
+  "taxa_validos": 1.0,
+  "mapas_unicos_validos": 1970,
+  "tvd_era_ref": 0.09300000000000003
+ },
+ {
+  "tileset": "costa",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.7584,
+  "taxa_validos": 0.1005,
+  "mapas_unicos_validos": 201,
+  "tvd_era_ref": 0.20563930348258705
+ },
+ {
+  "tileset": "costa",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.7584,
+  "taxa_validos": 0.0355,
+  "mapas_unicos_validos": 71,
+  "tvd_era_ref": 0.2487323943661972
+ },
+ {
+  "tileset": "costa",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.687,
+  "taxa_validos": 1.0,
+  "mapas_unicos_validos": 1963,
+  "tvd_era_ref": 0.1395
+ },
+ {
+  "tileset": "costa",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.687,
+  "taxa_validos": 0.1185,
+  "mapas_unicos_validos": 236,
+  "tvd_era_ref": 0.31003375527426164
+ },
+ {
+  "tileset": "costa",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.687,
+  "taxa_validos": 0.02,
+  "mapas_unicos_validos": 40,
+  "tvd_era_ref": 0.394
+ },
+ {
+  "tileset": "costa",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.694,
+  "taxa_validos": 1.0,
+  "mapas_unicos_validos": 1962,
+  "tvd_era_ref": 0.134
+ },
+ {
+  "tileset": "costa",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.694,
+  "taxa_validos": 0.115,
+  "mapas_unicos_validos": 229,
+  "tvd_era_ref": 0.44071739130434784
+ },
+ {
+  "tileset": "costa",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.694,
+  "taxa_validos": 0.034,
+  "mapas_unicos_validos": 68,
+  "tvd_era_ref": 0.42414705882352943
+ },
+ {
+  "tileset": "costa",
+  "variante": "D condicionado (híbrido)",
+  "fonte_dos_blocos": "simulador ideal",
+  "circuitos_distintos": 112,
+  "portas_2q_por_bloco": null,
+  "taxa_validos": 1.0,
+  "mapas_unicos_validos": 993,
+  "tvd_era_ref": 0.07350000000000001
+ },
+ {
+  "tileset": "costa",
+  "variante": "D condicionado (híbrido)",
+  "fonte_dos_blocos": "FakeTorino (simulado)",
+  "circuitos_distintos": 239,
+  "portas_2q_por_bloco": 147.28033472803347,
+  "taxa_validos": 0.232,
+  "mapas_unicos_validos": 232,
+  "tvd_era_ref": 0.1376551724137931
+ },
+ {
+  "tileset": "direcional",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 0.955,
+  "taxa_validos": 0.957,
+  "mapas_unicos_validos": 1524,
+  "tvd_era_ref": 0.1618990179508578
+ },
+ {
+  "tileset": "direcional",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 0.955,
+  "taxa_validos": 0.025,
+  "mapas_unicos_validos": 50,
+  "tvd_era_ref": 0.1950186428038777
+ },
+ {
+  "tileset": "direcional",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ideal",
+  "blocos_validos": 0.955,
+  "taxa_validos": 0.0245,
+  "mapas_unicos_validos": 49,
+  "tvd_era_ref": 0.20630355050297522
+ },
+ {
+  "tileset": "direcional",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.652,
+  "taxa_validos": 0.947,
+  "mapas_unicos_validos": 1630,
+  "tvd_era_ref": 0.1032275870975261
+ },
+ {
+  "tileset": "direcional",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.652,
+  "taxa_validos": 0.0215,
+  "mapas_unicos_validos": 43,
+  "tvd_era_ref": 0.23762204533236217
+ },
+ {
+  "tileset": "direcional",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_kingston",
+  "blocos_validos": 0.652,
+  "taxa_validos": 0.003,
+  "mapas_unicos_validos": 6,
+  "tvd_era_ref": 0.4287844891871737
+ },
+ {
+  "tileset": "direcional",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.5256666666666666,
+  "taxa_validos": 0.9495,
+  "mapas_unicos_validos": 1538,
+  "tvd_era_ref": 0.13272616106675714
+ },
+ {
+  "tileset": "direcional",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.5256666666666666,
+  "taxa_validos": 0.018,
+  "mapas_unicos_validos": 36,
+  "tvd_era_ref": 0.18810589112602535
+ },
+ {
+  "tileset": "direcional",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_marrakesh",
+  "blocos_validos": 0.5256666666666666,
+  "taxa_validos": 0.002,
+  "mapas_unicos_validos": 4,
+  "tvd_era_ref": 0.45115585384041756
+ },
+ {
+  "tileset": "direcional",
+  "variante": "A filtro completo",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.5655,
+  "taxa_validos": 0.9395,
+  "mapas_unicos_validos": 1587,
+  "tvd_era_ref": 0.12088672676019223
+ },
+ {
+  "tileset": "direcional",
+  "variante": "B sem filtro de bordas",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.5655,
+  "taxa_validos": 0.02,
+  "mapas_unicos_validos": 40,
+  "tvd_era_ref": 0.2894668158090977
+ },
+ {
+  "tileset": "direcional",
+  "variante": "C sem nenhum filtro",
+  "fonte_dos_blocos": "ibm_fez",
+  "blocos_validos": 0.5655,
+  "taxa_validos": 0.001,
+  "mapas_unicos_validos": 2,
+  "tvd_era_ref": 0.7949291573452647
+ },
+ {
+  "tileset": "direcional",
+  "variante": "D condicionado (híbrido)",
+  "fonte_dos_blocos": "simulador ideal",
+  "circuitos_distintos": 130,
+  "portas_2q_por_bloco": null,
+  "taxa_validos": 0.646,
+  "mapas_unicos_validos": 618,
+  "tvd_era_ref": 0.05302521338218555
+ },
+ {
+  "tileset": "direcional",
+  "variante": "D condicionado (híbrido)",
+  "fonte_dos_blocos": "FakeTorino (simulado)",
+  "circuitos_distintos": 238,
+  "portas_2q_por_bloco": 141.9327731092437,
+  "taxa_validos": 0.072,
+  "mapas_unicos_validos": 72,
+  "tvd_era_ref": 0.19714765100671142
+ }
+]

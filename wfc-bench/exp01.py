@@ -1,7 +1,12 @@
-# Experimento 1: CWFC x QWFC em grids pequenos (ideal, ruído genérico e
-# ablação sem emaranhamento).
-# python exp01.py            -> completo
-# python exp01.py --rapido   -> sem o 4x4
+"""Experimento 1: CWFC x QWFC em grids pequenos.
+
+H1: em simulador ideal, o QWFC reproduz a distribuição do seu gêmeo clássico
+    e como ela se compara à distribuição-alvo e ao WFC clássico.
+H2: com ruído, a taxa de mapas válidos cai conforme o grid cresce.
+Ablação: QWFC sem emaranhamento (sem portas controladas).
+
+Uso: python exp01.py [--rapido]
+"""
 import argparse, json, time, csv
 import numpy as np
 from qiskit import transpile
@@ -19,13 +24,13 @@ def noise_model(p2):
     nm = NoiseModel()
     nm.add_all_qubit_quantum_error(depolarizing_error(p2 / 10, 1), ["rz", "sx", "x"])
     nm.add_all_qubit_quantum_error(depolarizing_error(p2, 2), ["cx"])
-    pr = p2  # leitura com o mesmo erro da porta de 2 qubits
+    pr = p2  # erro de leitura da mesma ordem do erro de 2 qubits
     nm.add_all_qubit_readout_error(ReadoutError([[1 - pr, pr], [pr, 1 - pr]]))
     return nm
 
 
 def era_hist(pairs_with_weights, bins=6):
-    # histograma 2D normalizado (densidade x heterogeneidade)
+    """Histograma 2D normalizado das métricas ERA, como dict célula->massa."""
     h = {}
     for (d, het), w in pairs_with_weights:
         k = (min(int(d * bins), bins - 1), min(int(het * bins), bins - 1))
@@ -64,7 +69,7 @@ def run(args):
             qexact = exact_sequential(ts, R, C) if exact_ok else None
             print(f"== {tsname} {R}x{C}", flush=True)
 
-            # amostras do próprio alvo, para ver o erro só de amostragem
+            # --- referência: amostras da própria distribuição-alvo (piso de ruído amostral)
             if target is not None:
                 keys = list(target); p = np.array([target[k] for k in keys])
                 idx = rng.choice(len(keys), size=N, p=p)
@@ -72,6 +77,7 @@ def run(args):
                 r, v = summarize("alvo (referência)", ts, R, C, maps, {}, target, qexact)
                 rows.append(r); era_points[(tsname, R, C, r["metodo"])] = v
 
+            # --- clássicos
             for name, fn in [("CWFC sequencial", lambda: cwfc.sequential(ts, R, C, rng)),
                              ("CWFC restart", lambda: cwfc.wfc(ts, R, C, rng, backtrack=False)),
                              ("CWFC backtracking", lambda: cwfc.wfc(ts, R, C, rng, backtrack=True))]:
@@ -89,6 +95,7 @@ def run(args):
                 rows.append(r); era_points[(tsname, R, C, name)] = v
                 print("  ", name, f"{r['taxa_validos']:.3f}", flush=True)
 
+            # --- quânticos
             configs = [("QWFC ideal", True, None), ("QWFC sem emaranhamento", False, None)]
             if (R, C) in noisy_grids:
                 configs += [(f"QWFC ruído p2={p:g}", True, p) for p in args.ruido]
@@ -121,7 +128,7 @@ def figures(rows, era_points, out):
     import matplotlib; matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     ts = {n: f() for n, f in TILESETS.items()}
-    # válidos x ruído x grid
+    # Figura 1: taxa de válidos x ruído x grid (H2)
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.8), sharey=True)
     for ax, tsn in zip(axes, ["costa", "direcional"]):
         for grid in ["2x2", "2x3", "3x3"]:
@@ -135,7 +142,7 @@ def figures(rows, era_points, out):
     axes[0].set_ylabel("taxa de mapas válidos"); axes[0].legend(title="grid")
     fig.tight_layout(); fig.savefig(f"{out}/fig_h2_validos_ruido.png", dpi=150); plt.close(fig)
 
-    # ERA em 3x3
+    # Figura 2: ERA (densidade x heterogeneidade) em 3x3
     methods = ["alvo (referência)", "CWFC backtracking", "CWFC sequencial", "QWFC ideal",
                "QWFC ruído p2=0.01", "QWFC sem emaranhamento"]
     fig, axes = plt.subplots(2, len(methods), figsize=(3 * len(methods), 6))
@@ -150,7 +157,7 @@ def figures(rows, era_points, out):
             if col == 0: ax.set_ylabel("heterogeneidade")
     fig.tight_layout(); fig.savefig(f"{out}/fig_era_3x3.png", dpi=150); plt.close(fig)
 
-    # custo do circuito
+    # Figura 3: custo do circuito por tamanho de grid
     fig, ax = plt.subplots(figsize=(5, 3.8))
     for tsn in ["costa", "direcional"]:
         rr = [r for r in rows if r["tileset"] == tsn and r["metodo"] == "QWFC ideal"]

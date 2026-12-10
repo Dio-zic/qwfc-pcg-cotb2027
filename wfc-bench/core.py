@@ -1,12 +1,13 @@
-# Funções comuns aos experimentos: validação, distribuição condicional,
-# distribuições exatas e métricas.
+"""Funções comuns: validação de mapas, distribuição condicional local
+(usada pelo QWFC e pelo seu gêmeo clássico) e distribuições exatas."""
 import itertools
 import numpy as np
 
-NONE = -1  # sem vizinho (borda) ou vizinho ainda não decidido
+NONE = -1  # vizinho inexistente (borda) ou ainda não decidido
 
 
 def is_valid(grid, ts):
+    """grid: array (R, C) de inteiros. Retorna True se todas as adjacências valem."""
     g = np.asarray(grid)
     ok_h = ts.H[g[:, :-1], g[:, 1:]].all() if g.shape[1] > 1 else True
     ok_v = ts.V[g[:-1, :], g[1:, :]].all() if g.shape[0] > 1 else True
@@ -14,9 +15,10 @@ def is_valid(grid, ts):
 
 
 def conditional(ts, left, top):
-    # Probabilidade de cada peça dada a peça da esquerda e a de cima.
-    # Se nenhuma serve, usa uniforme e avisa que houve contradição
-    # (o mapa vai sair inválido).
+    """Distribuição da peça de uma casa dadas a peça à esquerda e a de cima
+    (ordem linha a linha). Retorna (probs, contradição?).
+    Se nenhuma peça é permitida, devolve uniforme e marca contradição:
+    o mapa resultante sai inválido e é contado como tal."""
     allowed = np.ones(ts.n, dtype=bool)
     if left != NONE:
         allowed &= ts.H[left].astype(bool)
@@ -29,7 +31,7 @@ def conditional(ts, left, top):
 
 
 def all_maps(R, C, n):
-    # todos os n^(R*C) mapas, um por linha
+    """Todos os n^(R*C) mapas como array (N, R*C), ordem lexicográfica."""
     idx = np.arange(n ** (R * C), dtype=np.int64)
     out = np.empty((idx.size, R * C), dtype=np.int8)
     for k in range(R * C - 1, -1, -1):
@@ -43,7 +45,8 @@ def map_key(grid):
 
 
 def exact_target(ts, R, C):
-    # alvo: só mapas válidos, probabilidade proporcional ao produto dos pesos
+    """Distribuição-alvo de referência: P(mapa) ∝ Π pesos, só sobre mapas válidos.
+    Retorna dict mapa->prob."""
     maps = all_maps(R, C, ts.n)
     g = maps.reshape(-1, R, C)
     ok = np.ones(len(maps), dtype=bool)
@@ -57,8 +60,8 @@ def exact_target(ts, R, C):
 
 
 def exact_sequential(ts, R, C):
-    # distribuição exata da geração linha a linha (a mesma que o circuito QWFC
-    # prepara), incluindo os mapas inválidos
+    """Distribuição exata do gerador local em ordem fixa (= o que o circuito QWFC
+    prepara). Retorna dict mapa->prob (inclui mapas inválidos de contradição)."""
     dist = {(): 1.0}
     for k in range(R * C):
         i, j = divmod(k, C)
@@ -75,11 +78,13 @@ def exact_sequential(ts, R, C):
 
 
 def tvd(p, q):
+    """Distância de variação total entre dois dicts mapa->prob."""
     keys = set(p) | set(q)
     return 0.5 * sum(abs(p.get(k, 0.0) - q.get(k, 0.0)) for k in keys)
 
 
 def empirical(samples):
+    """samples: lista de tuplas-mapa. Retorna dict mapa->freq."""
     d = {}
     for s in samples:
         d[s] = d.get(s, 0) + 1
@@ -88,8 +93,9 @@ def empirical(samples):
 
 
 def era_features(grid, ts):
-    # densidade: fração de peças da metade de cima (terra/montanha no costa)
-    # heterogeneidade: fração de pares vizinhos diferentes
+    """Duas métricas simples para Expressive Range Analysis:
+    - densidade: fração de casas com peça de índice >= n/2 ('terra' no tileset costa);
+    - heterogeneidade: fração de pares vizinhos com peças diferentes."""
     g = np.asarray(grid)
     dens = float((g >= ts.n // 2).mean())
     diff = 0

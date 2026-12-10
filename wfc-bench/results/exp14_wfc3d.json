@@ -1,0 +1,162 @@
+{
+ "tileset": [
+  "Ar",
+  "Grama",
+  "Terra",
+  "Pedra",
+  "Areia",
+  "\u00c1gua",
+  "Tronco",
+  "Folhas"
+ ],
+ "pesos": [
+  3.0,
+  1.0,
+  0.8,
+  1.0,
+  0.5,
+  0.8,
+  0.1,
+  0.2
+ ],
+ "escala": [
+  {
+   "dims": [
+    3,
+    3,
+    3
+   ],
+   "celulas": 27,
+   "n_seq": 2000,
+   "v_seq": 0.713,
+   "n_cwfc": 200,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 0.0,
+   "seg_por_mundo": 0.0024083590507507323
+  },
+  {
+   "dims": [
+    4,
+    4,
+    4
+   ],
+   "celulas": 64,
+   "n_seq": 2000,
+   "v_seq": 0.278,
+   "n_cwfc": 200,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 0.02,
+   "seg_por_mundo": 0.007129019498825074
+  },
+  {
+   "dims": [
+    4,
+    6,
+    6
+   ],
+   "celulas": 144,
+   "n_seq": 1000,
+   "v_seq": 0.072,
+   "n_cwfc": 100,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 0.01,
+   "seg_por_mundo": 0.01640216827392578
+  },
+  {
+   "dims": [
+    6,
+    8,
+    8
+   ],
+   "celulas": 384,
+   "n_seq": 1000,
+   "v_seq": 0.004,
+   "n_cwfc": 100,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 0.16,
+   "seg_por_mundo": 0.06646368980407714
+  },
+  {
+   "dims": [
+    8,
+    12,
+    12
+   ],
+   "celulas": 1152,
+   "n_seq": 300,
+   "v_seq": 0.0,
+   "n_cwfc": 30,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 1.0333333333333334,
+   "seg_por_mundo": 0.3689225991566976
+  },
+  {
+   "dims": [
+    10,
+    16,
+    16
+   ],
+   "celulas": 2560,
+   "n_seq": 200,
+   "v_seq": 0.0,
+   "n_cwfc": 20,
+   "v_cwfc": 1.0,
+   "reinicios_medios": 5.25,
+   "seg_por_mundo": 2.8234667420387267
+  }
+ ],
+ "qwfc_ideal": [
+  {
+   "dims": [
+    3,
+    1,
+    2
+   ],
+   "qubits": 18,
+   "metodo": "statevector",
+   "mapas_possiveis": 60,
+   "v_ideal": 0.9589052354730011,
+   "v_qwfc": 0.956,
+   "tvd": 0.049986312144836086,
+   "tvd_amostragem": 0.04508610501159805,
+   "portas2q_fez": [
+    2572,
+    2498,
+    2303
+   ],
+   "v_chip_previsto": {
+    "costa": 0.009550364075611106,
+    "direcional": 0.0003418990226209761
+   },
+   "seg": 1.0
+  },
+  {
+   "dims": [
+    3,
+    2,
+    2
+   ],
+   "qubits": 36,
+   "metodo": "matrix_product_state",
+   "mapas_possiveis": 4434,
+   "v_ideal": 0.8741958702276666,
+   "v_qwfc": 0.8765000000000001,
+   "tvd": 0.32140649710338115,
+   "tvd_amostragem": 0.3207930308082865,
+   "portas2q_fez": [
+    20155,
+    20850,
+    20621
+   ],
+   "v_chip_previsto": {
+    "costa": 1.605923311244887e-17,
+    "direcional": 1.3039868793539915e-29
+   },
+   "seg": 64.0
+  }
+ ],
+ "eps": {
+  "costa": 0.0018759515576523948,
+  "direcional": 0.003231189293866009
+ }
+}

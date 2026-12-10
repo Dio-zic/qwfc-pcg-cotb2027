@@ -1,0 +1,868 @@
+{
+ "jobs": [
+  {
+   "job_id": "dbq81ilt7fqc738agseg",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:50"
+  },
+  {
+   "job_id": "dbq81is4148s739vmp1g",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:51"
+  },
+  {
+   "job_id": "dbq81is4148s739vmp20",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:52"
+  },
+  {
+   "job_id": "dbq81j0ou4as73cuo9ag",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:52"
+  },
+  {
+   "job_id": "dbq81j8qtr0c738fghj0",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:53"
+  },
+  {
+   "job_id": "dbq81jgou4as73cuo9b0",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:54"
+  },
+  {
+   "job_id": "dbq81jgqtr0c738fghjg",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:54"
+  },
+  {
+   "job_id": "dbq81js4148s739vmp40",
+   "backend": "ibm_kingston",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 358
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 355
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 589
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 662
+    }
+   ],
+   "enviado_em": "2026-11-11 14:50:55"
+  },
+  {
+   "job_id": "dbq81l8ou4as73cuo9e0",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:02"
+  },
+  {
+   "job_id": "dbq81lgqtr0c738fghmg",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:02"
+  },
+  {
+   "job_id": "dbq81ltt7fqc738agsig",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:03"
+  },
+  {
+   "job_id": "dbq81m44148s739vmp70",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:04"
+  },
+  {
+   "job_id": "dbq81m8qtr0c738fghng",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:05"
+  },
+  {
+   "job_id": "dbq81mc4148s739vmp80",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:06"
+  },
+  {
+   "job_id": "dbq81mk4148s739vmp8g",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:06"
+  },
+  {
+   "job_id": "dbq81ms4148s739vmp9g",
+   "backend": "ibm_marrakesh",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 351
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 352
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 596
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 657
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:07"
+  },
+  {
+   "job_id": "dbq81o5t7fqc738agsm0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:13"
+  },
+  {
+   "job_id": "dbq81ok4148s739vmpb0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:14"
+  },
+  {
+   "job_id": "dbq81ooou4as73cuo9j0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:15"
+  },
+  {
+   "job_id": "dbq81ooou4as73cuo9k0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:15"
+  },
+  {
+   "job_id": "dbq81p5t7fqc738agsng",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:16"
+  },
+  {
+   "job_id": "dbq81p8ou4as73cuo9l0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:17"
+  },
+  {
+   "job_id": "dbq81pk4148s739vmpd0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:18"
+  },
+  {
+   "job_id": "dbq81pgou4as73cuo9m0",
+   "backend": "ibm_fez",
+   "shots": 1000,
+   "casos": [
+    {
+     "tileset": "costa",
+     "grid": "2x2",
+     "portas_2q": 148,
+     "tipo_2q": "cz",
+     "profundidade": 356
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x2",
+     "portas_2q": 144,
+     "tipo_2q": "cz",
+     "profundidade": 348
+    },
+    {
+     "tileset": "costa",
+     "grid": "2x3",
+     "portas_2q": 301,
+     "tipo_2q": "cz",
+     "profundidade": 590
+    },
+    {
+     "tileset": "direcional",
+     "grid": "2x3",
+     "portas_2q": 277,
+     "tipo_2q": "cz",
+     "profundidade": 653
+    }
+   ],
+   "enviado_em": "2026-11-11 14:51:18"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "A_layout": {
+  "ibm_kingston": {
+   "costa 2x2": {
+    "layouts": 6,
+    "min": 0.749,
+    "max": 0.783,
+    "amplitude_pp": 3.400000000000003
+   },
+   "direcional 2x2": {
+    "layouts": 6,
+    "min": 0.609,
+    "max": 0.69,
+    "amplitude_pp": 8.099999999999996
+   },
+   "costa 2x3": {
+    "layouts": 6,
+    "min": 0.457,
+    "max": 0.541,
+    "amplitude_pp": 8.400000000000002
+   },
+   "direcional 2x3": {
+    "layouts": 6,
+    "min": 0.286,
+    "max": 0.36,
+    "amplitude_pp": 7.400000000000001
+   }
+  },
+  "ibm_fez": {
+   "costa 2x2": {
+    "layouts": 6,
+    "min": 0.702,
+    "max": 0.746,
+    "amplitude_pp": 4.400000000000004
+   },
+   "direcional 2x2": {
+    "layouts": 6,
+    "min": 0.563,
+    "max": 0.62,
+    "amplitude_pp": 5.700000000000005
+   },
+   "costa 2x3": {
+    "layouts": 6,
+    "min": 0.389,
+    "max": 0.511,
+    "amplitude_pp": 12.2
+   },
+   "direcional 2x3": {
+    "layouts": 6,
+    "min": 0.267,
+    "max": 0.311,
+    "amplitude_pp": 4.399999999999999
+   }
+  },
+  "ibm_marrakesh": {
+   "costa 2x2": {
+    "layouts": 6,
+    "min": 0.555,
+    "max": 0.635,
+    "amplitude_pp": 7.9999999999999964
+   },
+   "direcional 2x2": {
+    "layouts": 6,
+    "min": 0.466,
+    "max": 0.515,
+    "amplitude_pp": 4.899999999999999
+   },
+   "costa 2x3": {
+    "layouts": 6,
+    "min": 0.309,
+    "max": 0.549,
+    "amplitude_pp": 24.000000000000004
+   },
+   "direcional 2x3": {
+    "layouts": 6,
+    "min": 0.174,
+    "max": 0.378,
+    "amplitude_pp": 20.400000000000002
+   }
+  },
+  "caso_do_artigo": {
+   "caso": "Kingston, direcional 2x3",
+   "seis_layouts_mesmo_job": {
+    "min": 0.286,
+    "max": 0.36,
+    "amplitude_pp": 7.400000000000001
+   },
+   "layout_tabela_media_8_jobs": 0.43374999999999997,
+   "amplitude_incluindo_layout_da_tabela_pp": 14.774999999999999,
+   "obs": "os 14,8 pp misturam 6 layouts de um mesmo job com a média de 8 jobs de outro dia; a comparação limpa entre layouts é a de 7,4 pp."
+  },
+  "resumo_pp": {
+   "kingston_max": 8.400000000000002,
+   "todos_chips_max": 24.000000000000004,
+   "mediana": 7.699999999999999
+  }
+ },
+ "B_modelo": {
+  "n_pontos_total": 92,
+  "familias": {
+   "costa": {
+    "eps_treino_2x2_2x3": 0.0018598609783386701,
+    "n_treino": 44,
+    "eps_todos_os_pontos": 0.0018759515576523948,
+    "n_todos": 46,
+    "teste_3x3_4x4": [
+     {
+      "chip": "ibm_kingston",
+      "grid": "3x3",
+      "G_medido": 624,
+      "G_extrapolado": 551.6096600617511,
+      "v_obs": 0.24,
+      "v_ideal": 1.0000000000000053,
+      "prev_ajuste_so_2x2_2x3_G_medido": 0.3133127924695506,
+      "prev_ajuste_so_2x2_2x3_G_extrapolado": 0.3584674987587999,
+      "prev_ajuste_com_todos_G_medido (artigo)": 0.31018270877522514
+     },
+     {
+      "chip": "ibm_kingston",
+      "grid": "4x4",
+      "G_medido": 1465,
+      "G_extrapolado": 1384.95550314723,
+      "v_obs": 0.064,
+      "v_ideal": 1.0000000000011051,
+      "prev_ajuste_so_2x2_2x3_G_medido": 0.06556610994182015,
+      "prev_ajuste_so_2x2_2x3_G_extrapolado": 0.07609104485647863,
+      "prev_ajuste_com_todos_G_medido (artigo)": 0.06403861411856589
+     }
+    ]
+   },
+   "direcional": {
+    "eps_treino_2x2_2x3": 0.0029129129591834763,
+    "n_treino": 44,
+    "eps_todos_os_pontos": 0.003231189293866009,
+    "n_todos": 46,
+    "teste_3x3_4x4": [
+     {
+      "chip": "ibm_kingston",
+      "grid": "3x3",
+      "G_medido": 608,
+      "G_extrapolado": 551.6096600617511,
+      "v_obs": 0.092,
+      "v_ideal": 0.8263888888888903,
+      "prev_ajuste_so_2x2_2x3_G_medido": 0.14061341584245057,
+      "prev_ajuste_so_2x2_2x3_G_extrapolado": 0.165715845137447,
+      "prev_ajuste_com_todos_G_medido (artigo)": 0.11587388273413056
+     },
+     {
+      "chip": "ibm_kingston",
+      "grid": "4x4",
+      "G_medido": 1442,
+      "G_extrapolado": 1384.95550314723,
+      "v_obs": 0.001,
+      "v_ideal": 0.6597704475308611,
+      "prev_ajuste_so_2x2_2x3_G_medido": 0.009889479156598718,
+      "prev_ajuste_so_2x2_2x3_G_extrapolado": 0.011677187296455767,
+      "prev_ajuste_com_todos_G_medido (artigo)": 0.006249597152028166
+     }
+    ]
+   }
+  }
+ },
+ "C_hwfc_reuso": {
+  "costa": {
+   "validos_1000_mapas": 0.217,
+   "ic95_binomial_ingenuo": [
+    0.19256037369509343,
+    0.24360565090480366
+   ],
+   "ic95_bootstrap_por_contexto": [
+    0.178,
+    0.25667499999999993
+   ],
+   "dp_bootstrap": 0.02079392940259248,
+   "medicoes_fisicas_distintas": 28900,
+   "circuitos": 289,
+   "shots_por_circuito": 100
+  },
+  "direcional": {
+   "validos_1000_mapas": 0.078,
+   "ic95_binomial_ingenuo": [
+    0.06294691874223309,
+    0.09628298366468054
+   ],
+   "ic95_bootstrap_por_contexto": [
+    0.05395,
+    0.099525
+   ],
+   "dp_bootstrap": 0.013513589456543363,
+   "medicoes_fisicas_distintas": 28900,
+   "circuitos": 289,
+   "shots_por_circuito": 100
+  }
+ },
+ "D_cwfc_100pct": {
+  "exp13": [
+   {
+    "tileset": "costa",
+    "grid": "3x3",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "costa",
+    "grid": "4x4",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "costa",
+    "grid": "5x5",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "costa",
+    "grid": "6x6",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "costa",
+    "grid": "8x8",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   },
+   {
+    "tileset": "costa",
+    "grid": "10x10",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   },
+   {
+    "tileset": "direcional",
+    "grid": "3x3",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "direcional",
+    "grid": "4x4",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "direcional",
+    "grid": "5x5",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "direcional",
+    "grid": "6x6",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "direcional",
+    "grid": "8x8",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   },
+   {
+    "tileset": "direcional",
+    "grid": "10x10",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "2x2",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "3x3",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "4x4",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "5x5",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "6x6",
+    "mapas": 300,
+    "validos": 300,
+    "limite_inferior_95": 0.9873565700022642
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "8x8",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   },
+   {
+    "tileset": "dungeon8",
+    "grid": "10x10",
+    "mapas": 100,
+    "validos": 100,
+    "limite_inferior_95": 0.963005192523998
+   }
+  ],
+  "regra_dos_tres": "com n mapas válidos e 0 inválidos, o limite inferior de 95% é aproximadamente 1 - 3/n"
+ },
+ "E_jogabilidade_dungeon8": {
+  "definicao": "chão = Chão, Baú ou Ponte; vizinhança de 4; Água, Lava, Rocha, Parede e Minério bloqueiam; região = componente conexo do chão",
+  "resultados": {
+   "6x6": {
+    "CWFC": {
+     "mapas": 300,
+     "sem_chao_%": 3.3333333333333335,
+     "uma_unica_regiao_%": 50.0,
+     "fracao_do_chao_na_maior_regiao_media": 0.885800068587298,
+     "com_algum_bau_%": 67.66666666666667,
+     "todos_os_baus_na_maior_regiao_%_dos_mapas_com_bau": 95.07389162561576
+    },
+    "ordem_fixa_so_validos": {
+     "mapas": 300,
+     "sem_chao_%": 1.0,
+     "uma_unica_regiao_%": 30.0,
+     "fracao_do_chao_na_maior_regiao_media": 0.8017913568725608,
+     "com_algum_bau_%": 61.333333333333336,
+     "todos_os_baus_na_maior_regiao_%_dos_mapas_com_bau": 90.21739130434783
+    },
+    "n_ordem_fixa_validos": 300
+   },
+   "10x10": {
+    "CWFC": {
+     "mapas": 300,
+     "sem_chao_%": 0.0,
+     "uma_unica_regiao_%": 26.666666666666668,
+     "fracao_do_chao_na_maior_regiao_media": 0.8628959299217487,
+     "com_algum_bau_%": 94.0,
+     "todos_os_baus_na_maior_regiao_%_dos_mapas_com_bau": 79.7872340425532
+    },
+    "ordem_fixa_so_validos": {
+     "mapas": 300,
+     "sem_chao_%": 0.0,
+     "uma_unica_regiao_%": 7.666666666666667,
+     "fracao_do_chao_na_maior_regiao_media": 0.764428801834228,
+     "com_algum_bau_%": 89.0,
+     "todos_os_baus_na_maior_regiao_%_dos_mapas_com_bau": 73.78277153558052
+    },
+    "n_ordem_fixa_validos": 300
+   }
+  }
+ }
+}

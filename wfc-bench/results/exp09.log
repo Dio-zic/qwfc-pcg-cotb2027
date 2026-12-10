@@ -1,0 +1,28 @@
+costa A filtro completo ideal 1.0 1946
+costa B sem filtro de bordas ideal 0.101 201
+costa C sem nenhum filtro ideal 0.106 212
+costa A filtro completo ibm_kingston 1.0 1970
+costa B sem filtro de bordas ibm_kingston 0.101 201
+costa C sem nenhum filtro ibm_kingston 0.035 71
+costa A filtro completo ibm_marrakesh 1.0 1963
+costa B sem filtro de bordas ibm_marrakesh 0.118 236
+costa C sem nenhum filtro ibm_marrakesh 0.02 40
+costa A filtro completo ibm_fez 1.0 1962
+costa B sem filtro de bordas ibm_fez 0.115 229
+costa C sem nenhum filtro ibm_fez 0.034 68
+costa D simulador ideal 1.0 993 None 12s
+costa D FakeTorino (simulado) 0.232 232 147.28033472803347 367s
+direcional A filtro completo ideal 0.957 1524
+direcional B sem filtro de bordas ideal 0.025 50
+direcional C sem nenhum filtro ideal 0.025 49
+direcional A filtro completo ibm_kingston 0.947 1630
+direcional B sem filtro de bordas ibm_kingston 0.021 43
+direcional C sem nenhum filtro ibm_kingston 0.003 6
+direcional A filtro completo ibm_marrakesh 0.95 1538
+direcional B sem filtro de bordas ibm_marrakesh 0.018 36
+direcional C sem nenhum filtro ibm_marrakesh 0.002 4
+direcional A filtro completo ibm_fez 0.94 1587
+direcional B sem filtro de bordas ibm_fez 0.02 40
+direcional C sem nenhum filtro ibm_fez 0.001 2
+direcional D simulador ideal 0.646 618 None 13s
+direcional D FakeTorino (simulado) 0.072 72 141.9327731092437 372s

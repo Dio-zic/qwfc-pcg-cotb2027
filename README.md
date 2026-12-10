@@ -2,6 +2,8 @@
 
 Código, dados e figuras do artigo *Geração Procedural de Mapas por Wave Function Collapse: Versões Clássica, Quântica e Híbrida, do Simulador a Chips IBM Reais* (submissão ao Computer on the Beach 2027).
 
+Inventário dos experimentos, jobs, regras das peças e detalhes de reprodução: [REPRODUCAO.md](REPRODUCAO.md).
+
 ## Pastas
 
 | Pasta | Conteúdo |

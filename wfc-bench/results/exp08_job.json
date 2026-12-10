@@ -1,0 +1,35 @@
+{
+ "job_id": "dbq827k4148s739vmpu0",
+ "backend": "ibm_kingston",
+ "shots": 1000,
+ "casos": [
+  {
+   "tileset": "costa8",
+   "grid": "2x2",
+   "portas_2q": 1128,
+   "tipo_2q": "cz",
+   "profundidade": 2932
+  },
+  {
+   "tileset": "direcional8",
+   "grid": "2x2",
+   "portas_2q": 1114,
+   "tipo_2q": "cz",
+   "profundidade": 2908
+  },
+  {
+   "tileset": "costa8",
+   "grid": "2x3",
+   "portas_2q": 2528,
+   "tipo_2q": "cz",
+   "profundidade": 4658
+  },
+  {
+   "tileset": "direcional8",
+   "grid": "2x3",
+   "portas_2q": 2304,
+   "tipo_2q": "cz",
+   "profundidade": 5310
+  }
+ ]
+}

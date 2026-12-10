@@ -1,0 +1,36 @@
+{
+ "job_id": "dbpeep0ou4as73cthks0",
+ "backend": "ibm_marrakesh",
+ "shots": 1000,
+ "enviado_em": "2026-11-10 09:44:04",
+ "casos": [
+  {
+   "tileset": "costa",
+   "grid": "2x2",
+   "portas_2q": 148,
+   "tipo_2q": "cz",
+   "profundidade": 354
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x2",
+   "portas_2q": 144,
+   "tipo_2q": "cz",
+   "profundidade": 354
+  },
+  {
+   "tileset": "costa",
+   "grid": "2x3",
+   "portas_2q": 301,
+   "tipo_2q": "cz",
+   "profundidade": 591
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x3",
+   "portas_2q": 277,
+   "tipo_2q": "cz",
+   "profundidade": 656
+  }
+ ]
+}

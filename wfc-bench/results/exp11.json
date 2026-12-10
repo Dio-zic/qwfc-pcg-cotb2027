@@ -1,0 +1,26 @@
+[
+ {
+  "tileset": "costa",
+  "fonte": "ibm_kingston",
+  "shots_por_circuito": 100,
+  "circuitos": 289,
+  "faltas": 0,
+  "taxa_validos": 0.209,
+  "mapas_unicos_validos": 209,
+  "tvd_era_ref": 0.18201674641148327,
+  "portas_2q_media": 145.77162629757785,
+  "job_id": "dbq9dc6jjaos73agsnbg"
+ },
+ {
+  "tileset": "direcional",
+  "fonte": "ibm_kingston",
+  "shots_por_circuito": 100,
+  "circuitos": 289,
+  "faltas": 0,
+  "taxa_validos": 0.069,
+  "mapas_unicos_validos": 68,
+  "tvd_era_ref": 0.18989722141166554,
+  "portas_2q_media": 143.57785467128028,
+  "job_id": "dbq9ddgk09pc73asrjmg"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "modo": "dd",
+  "tileset": "costa",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.6494140625
+ },
+ {
+  "modo": "dd",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.5380859375
+ },
+ {
+  "modo": "dd",
+  "tileset": "costa",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.416015625
+ },
+ {
+  "modo": "dd",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.2998046875
+ },
+ {
+  "modo": "twirling",
+  "tileset": "costa",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.65625
+ },
+ {
+  "modo": "twirling",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.5224609375
+ },
+ {
+  "modo": "twirling",
+  "tileset": "costa",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.4306640625
+ },
+ {
+  "modo": "twirling",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.3046875
+ },
+ {
+  "modo": "dd+twirling",
+  "tileset": "costa",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.6484375
+ },
+ {
+  "modo": "dd+twirling",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "medicoes": 1024,
+  "taxa_validos": 0.46484375
+ },
+ {
+  "modo": "dd+twirling",
+  "tileset": "costa",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.3056640625
+ },
+ {
+  "modo": "dd+twirling",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "medicoes": 1024,
+  "taxa_validos": 0.2138671875
+ }
+]

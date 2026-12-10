@@ -1,0 +1,26 @@
+{
+ "backend": "ibm_kingston",
+ "jobs": {
+  "dd": "dc45tpds2omc738epio0",
+  "twirling": "dc45tq6q4uuc73a86pd0",
+  "dd+twirling": "dc45trinj2vs73djgq80"
+ },
+ "casos": [
+  [
+   "costa",
+   "2x2"
+  ],
+  [
+   "direcional",
+   "2x2"
+  ],
+  [
+   "costa",
+   "2x3"
+  ],
+  [
+   "direcional",
+   "2x3"
+  ]
+ ]
+}

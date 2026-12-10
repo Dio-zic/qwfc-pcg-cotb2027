@@ -1,0 +1,4 @@
+costa8 2x2 0.085 {'portas_2q': 1239, 'tipo_2q': 'cz', 'profundidade': 2941} 43s
+direcional8 2x2 0.051 {'portas_2q': 1141, 'tipo_2q': 'cz', 'profundidade': 3062} 54s
+costa8 2x3 0.012 {'portas_2q': 2305, 'tipo_2q': 'cz', 'profundidade': 5437} 1559s
+direcional8 2x3 0.005 {'portas_2q': 2373, 'tipo_2q': 'cz', 'profundidade': 5272} 1296s

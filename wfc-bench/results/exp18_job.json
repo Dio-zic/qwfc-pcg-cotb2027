@@ -1,0 +1,330 @@
+{
+ "job_id": "dc465seq4uuc73a87c8g",
+ "backend": "ibm_kingston",
+ "casos": [
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 148,
+   "tipo_2q": "cz",
+   "profundidade": 357
+  },
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 111,
+   "tipo_2q": "cz",
+   "profundidade": 242
+  },
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 301,
+   "tipo_2q": "cz",
+   "profundidade": 590
+  },
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 239,
+   "tipo_2q": "cz",
+   "profundidade": 517
+  },
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 624,
+   "tipo_2q": "cz",
+   "profundidade": 1272
+  },
+  {
+   "semente": 2026,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 449,
+   "tipo_2q": "cz",
+   "profundidade": 851
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 144,
+   "tipo_2q": "cz",
+   "profundidade": 352
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 114,
+   "tipo_2q": "cz",
+   "profundidade": 276
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 277,
+   "tipo_2q": "cz",
+   "profundidade": 653
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 244,
+   "tipo_2q": "cz",
+   "profundidade": 475
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 608,
+   "tipo_2q": "cz",
+   "profundidade": 1153
+  },
+  {
+   "semente": 2026,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 474,
+   "tipo_2q": "cz",
+   "profundidade": 861
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 358
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 122,
+   "tipo_2q": "cz",
+   "profundidade": 288
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 330,
+   "tipo_2q": "cz",
+   "profundidade": 612
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 240,
+   "tipo_2q": "cz",
+   "profundidade": 486
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 577,
+   "tipo_2q": "cz",
+   "profundidade": 1336
+  },
+  {
+   "semente": 1,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 456,
+   "tipo_2q": "cz",
+   "profundidade": 797
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 142,
+   "tipo_2q": "cz",
+   "profundidade": 338
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 118,
+   "tipo_2q": "cz",
+   "profundidade": 284
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 282,
+   "tipo_2q": "cz",
+   "profundidade": 677
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 237,
+   "tipo_2q": "cz",
+   "profundidade": 488
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 588,
+   "tipo_2q": "cz",
+   "profundidade": 1166
+  },
+  {
+   "semente": 1,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 495,
+   "tipo_2q": "cz",
+   "profundidade": 815
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 150,
+   "tipo_2q": "cz",
+   "profundidade": 358
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 119,
+   "tipo_2q": "cz",
+   "profundidade": 282
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 265,
+   "tipo_2q": "cz",
+   "profundidade": 631
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 235,
+   "tipo_2q": "cz",
+   "profundidade": 461
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 609,
+   "tipo_2q": "cz",
+   "profundidade": 1251
+  },
+  {
+   "semente": 2,
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 463,
+   "tipo_2q": "cz",
+   "profundidade": 818
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 148,
+   "tipo_2q": "cz",
+   "profundidade": 343
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "podado",
+   "portas_2q": 117,
+   "tipo_2q": "cz",
+   "profundidade": 271
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 291,
+   "tipo_2q": "cz",
+   "profundidade": 676
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "podado",
+   "portas_2q": 247,
+   "tipo_2q": "cz",
+   "profundidade": 466
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 577,
+   "tipo_2q": "cz",
+   "profundidade": 1290
+  },
+  {
+   "semente": 2,
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 495,
+   "tipo_2q": "cz",
+   "profundidade": 847
+  }
+ ]
+}

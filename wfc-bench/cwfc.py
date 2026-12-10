@@ -1,6 +1,11 @@
-# WFC clássico.
-# sequential: linha a linha, sem propagação (equivalente clássico do QWFC)
-# wfc: menor entropia + propagação; em contradição reinicia ou faz backtracking
+"""WFC clássico (CWFC).
+
+- sequential(): gerador local em ordem fixa, sem propagação. É o 'gêmeo clássico'
+  exato do circuito QWFC e serve de controle para H1.
+- wfc(): WFC no estilo Gumin: escolhe a casa de menor entropia, colapsa pelos pesos
+  e propaga restrições (AC-3). Em contradição, reinicia (restart) ou faz
+  backtracking (Karth & Smith), conforme o parâmetro `backtrack`.
+"""
 import math
 import numpy as np
 from core import NONE, conditional
@@ -20,7 +25,7 @@ def sequential(ts, R, C, rng):
 
 
 def _neighbors(R, C, i, j):
-    # devolve (linha, coluna, matriz, se usa a matriz transposta)
+    # (vi, vj, matriz que diz quais peças do vizinho são compatíveis com a peça daqui)
     if j + 1 < C: yield i, j + 1, "H", False
     if j - 1 >= 0: yield i, j - 1, "H", True
     if i + 1 < R: yield i + 1, j, "V", False
@@ -34,7 +39,7 @@ def _propagate(ts, dom, R, C, start):
         here = dom[i, j]
         for vi, vj, d, rev in _neighbors(R, C, i, j):
             M = ts.H if d == "H" else ts.V
-            # peças do vizinho que ainda combinam com alguma peça possível aqui
+            # suporte: peças do vizinho compatíveis com alguma peça ainda possível aqui
             sup = (M[here].any(axis=0) if not rev else M[:, here].any(axis=1)).astype(bool)
             new = dom[vi, vj] & sup
             if not new.any():
@@ -55,7 +60,7 @@ def _pick_cell(ts, dom, rng):
                 continue
             w = ts.weights[dom[i, j]]
             p = w / w.sum()
-            h = -(p * np.log(p)).sum() + 1e-6 * rng.random()  # ruído pequeno p/ desempate
+            h = -(p * np.log(p)).sum() + 1e-6 * rng.random()  # desempate aleatório
             if h < best_h:
                 best, best_h = (i, j), h
     return best
@@ -65,7 +70,7 @@ def wfc(ts, R, C, rng, backtrack=False, max_restarts=1000):
     stats = {"contradictions": 0, "backtracks": 0, "restarts": 0}
     for _ in range(max_restarts):
         dom = np.ones((R, C, ts.n), dtype=bool)
-        trail = []  # (domínios antes da escolha, i, j, peça)
+        trail = []  # pilha de (domínios salvos, casa, peça escolhida)
         failed = False
         while True:
             cell = _pick_cell(ts, dom, rng)
@@ -85,8 +90,8 @@ def wfc(ts, R, C, rng, backtrack=False, max_restarts=1000):
             if not backtrack:
                 failed = True
                 break
-            # volta a escolha, tira essa peça e tenta de novo;
-            # se não sobrar nada, volta mais um nível
+            # backtracking: desfaz a escolha, proíbe a peça e tenta de novo,
+            # voltando mais níveis se necessário
             dom = saved
             dom[i, j, t] = False
             while True:
@@ -94,7 +99,7 @@ def wfc(ts, R, C, rng, backtrack=False, max_restarts=1000):
                 if dom[i, j].any() and _propagate(ts, dom, R, C, [(i, j)]):
                     break
                 if not trail:
-                    return None, stats  # sem solução
+                    return None, stats  # problema sem solução
                 dom, i, j, t = trail.pop()
                 dom[i, j, t] = False
         if failed:

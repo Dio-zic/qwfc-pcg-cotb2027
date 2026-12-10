@@ -1,7 +1,16 @@
-# Experimento 2: QWFC transpilado para backends IBM falsos (FakeTorino e
-# FakeSherbrooke), com o ruído calibrado e o acoplamento heavy-hex de cada um.
-# Roda sem ruído (para ver se o roteamento muda algo) e com ruído.
-# python exp02.py --shots 2000
+"""Experimento 2: QWFC com backends IBM falsos (ruído calibrado + acoplamento heavy-hex).
+
+Responde ao passo 1 pendente do Experimento 1: o ruído despolarizante genérico, sem mapa de
+acoplamento, subestima o custo real. Aqui o circuito é transpilado para o backend (portas nativas
+ECR ou CZ, roteamento com SWAPs) e simulado com o modelo de ruído calibrado do próprio backend.
+
+Para cada backend, tileset e grid:
+  - "ideal roteado": mesmo circuito transpilado, sem ruído (confere que o roteamento não muda a distribuição);
+  - "ruído do backend": modelo de ruído completo do backend falso.
+Intervalo de confiança de 95% (Wilson) para a taxa de mapas válidos.
+
+Uso: python exp02.py [--shots 2000] [--backends FakeTorino FakeSherbrooke] [--grids 2x2 2x3 3x3]
+"""
 import argparse, csv, json, math, time
 import numpy as np
 from qiskit import transpile

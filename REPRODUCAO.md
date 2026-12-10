@@ -203,3 +203,28 @@ V (peça acima → peça abaixo); linha = peça de origem, colunas = peças perm
 - **Poda:** variáveis = ângulos livres (combinações de vizinhas que nunca ocorrem em mapas de probabilidade positiva do gerador ideal); função objetivo = soma dos módulos dos coeficientes da decomposição de Möttönen (L1); restrições = os ângulos das combinações possíveis ficam fixos; solver HiGHS pelo `scipy.optimize.linprog`; coeficientes abaixo de 1e-7 viram zero. É uma relaxação contínua, sem componente inteiro.
 - **624 e 603 portas:** 624 é o layout isolado (semente 2026) de 3×3 costa; 603 é a média dos 3 layouts (624, 577 e 609) do experimento de poda. O podado tem 449, 456 e 463 portas, média 456.
 - **Teste com CZ:** `K_PARES = [25, 50, 100]`, cada par com 2 portas, ou seja 50, 100 e 200 portas extras. Os pares entram depois da transpilação, entre barreiras, antes das medições.
+
+## Poda por layout
+
+Diferença de validade entre o circuito podado e o original no mesmo job do ibm_kingston (26/11/2026), 1000 medições por circuito. IC95 da diferença de duas proporções, aproximação normal. No artigo, os percentuais são as médias dos 3 layouts.
+
+| Conjunto | Grade | Semente | Portas orig. → podado | Válidos orig. → podado | Diferença (p.p.) | IC95 (p.p.) |
+|---|---|---|---|---|---|---|
+| costa | 2×2 | 1 | 150 → 122 | 0.769 → 0.749 | -2.0 | ±3.7 |
+| costa | 2×2 | 2 | 150 → 119 | 0.797 → 0.751 | -4.6 | ±3.7 |
+| costa | 2×2 | 2026 | 148 → 111 | 0.721 → 0.750 | +2.9 | ±3.9 |
+| costa | 2×3 | 1 | 330 → 240 | 0.556 → 0.607 | +5.1 | ±4.3 |
+| costa | 2×3 | 2 | 265 → 235 | 0.558 → 0.626 | +6.8 | ±4.3 |
+| costa | 2×3 | 2026 | 301 → 239 | 0.540 → 0.600 | +6.0 | ±4.3 |
+| costa | 3×3 | 1 | 577 → 456 | 0.273 → 0.365 | +9.2 | ±4.1 |
+| costa | 3×3 | 2 | 609 → 463 | 0.228 → 0.361 | +13.3 | ±4.0 |
+| costa | 3×3 | 2026 | 624 → 449 | 0.248 → 0.379 | +13.1 | ±4.0 |
+| direcional | 2×2 | 1 | 142 → 118 | 0.630 → 0.712 | +8.2 | ±4.1 |
+| direcional | 2×2 | 2 | 148 → 117 | 0.688 → 0.701 | +1.3 | ±4.0 |
+| direcional | 2×2 | 2026 | 144 → 114 | 0.607 → 0.710 | +10.3 | ±4.1 |
+| direcional | 2×3 | 1 | 282 → 237 | 0.443 → 0.405 | -3.8 | ±4.3 |
+| direcional | 2×3 | 2 | 291 → 247 | 0.416 → 0.465 | +4.9 | ±4.3 |
+| direcional | 2×3 | 2026 | 277 → 244 | 0.436 → 0.463 | +2.7 | ±4.4 |
+| direcional | 3×3 | 1 | 588 → 495 | 0.094 → 0.171 | +7.7 | ±3.0 |
+| direcional | 3×3 | 2 | 577 → 495 | 0.089 → 0.194 | +10.5 | ±3.0 |
+| direcional | 3×3 | 2026 | 608 → 474 | 0.147 → 0.198 | +5.1 | ±3.3 |

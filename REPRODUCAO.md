@@ -6,20 +6,20 @@ Complementa o artigo. Aqui estão o inventário dos experimentos, as regras das 
 
 | Bloco | O que foi executado | Onde está |
 |---|---|---|
-| Simulador ideal e com ruído | `exp01.py` a `exp03.py`; 2000 a 5000 mapas por método; FakeTorino e FakeSherbrooke com 1000 a 2000 medições e 5 rodadas | `results/exp01*`, `exp02*`, `exp03*` |
-| Casos pequenos em chip | 2×2 e 2×3, costa e direcional, 3 chips, 8 jobs por chip, 1000 medições por circuito (96 observações); média por caso na Tabela 1 do artigo | `results/exp07*` |
-| 3×3 e 4×4 em chip | 1 job no ibm_kingston, 10/11/2026, 1000 medições por circuito; taxa = válidos / 1000 | `results/exp05_job.json`, `exp05_counts.json` |
-| Layouts | 6 sementes de transpilação (1 a 6) por caso, nos 3 chips; Kingston ainda com a semente 2026 | `results/exp07b*` |
-| Modelo exponencial | 92 pontos: 12 médias da Tabela 1, 72 compilações (4 casos × 6 layouts × 3 chips), 4 pontos 3×3 e 4×4 no Kingston, 4 pontos de 8 peças; ajuste de ln(v_ideal/v) contra G, pela origem, sem pesos, sem exclusões | `exp12_modelo_ruido.py`, `results/exp12_modelo_ruido.json` (lista os 92 pontos, com chip, fonte e G) |
-| Mapas maiores (simulador) | 3×3 a 10×10; o QWFC ideal é representado pelo gerador sequencial equivalente (o circuito exigiria 200 qubits com 4 peças e 300 com 8); CWFC com 300 mapas até 6×6 e 100 acima | `exp13_grids_maiores.py`, `results/exp13*` |
-| HWFC por costura | variantes A, B e C com 2000 montagens cada; A só aceita blocos 2×2 válidos e confere as bordas, com até 400 candidatos por bloco; tentativa descartada se nenhum serve | `exp09_hwfc2.py`, `results/exp09_hwfc2.json` |
-| HWFC condicionado | 289 circuitos de bloco, 100 medições por circuito, 28 900 por conjunto, ibm_kingston; bootstrap com 100 réplicas | `exp11_hwfc_cond_chip.py`, `exp15_revisao.py`, `results/exp11*` |
-| Revisão (layout, bootstrap, jogabilidade) | contagens do job do HWFC condicionado baixadas de novo, sem QPU | `exp15_revisao.py`, `results/exp15_revisao.json` |
-| Dose-resposta com CZ | 25, 50 e 100 pares de CZ (50, 100 e 200 portas) inseridos depois da transpilação, com barreiras; contagem de portas = base + inseridas | `exp16_novos_testes_chip.py`, `results/exp16_chip.json` |
-| Poda de estados impossíveis | original e podado no mesmo job, 3 sementes, 2×2, 2×3 e 3×3, 1000 medições; programação linear em L1 (scipy.optimize.linprog, HiGHS) | `exp18_poda_estados_impossiveis.py`, `exp16_lib.py`, `results/exp18*` |
+| Simulador ideal e com ruído | `exp01.py` a `exp03.py`; vetor de estado exato até 3×4 (24 qubits) e 2000 a 5000 mapas por método; FakeTorino e FakeSherbrooke (`AerSimulator.from_backend`) com 5 rodadas (1000 medições em 2×2 e 2×3; 300 em 3×3) | `results/exp01*`, `exp02*`, `exp03*` |
+| Casos pequenos em chip | 2×2 e 2×3, costa e direcional, 3 chips, 8 jobs por chip (24 jobs de 11/11/2026, com os 4 circuitos juntos por job, 1000 medições por circuito = 96 observações); média por caso na Tabela 1 do artigo | `results/exp07*` |
+| 3×3 e 4×4 em chip | 1 job no ibm_kingston, 10/11/2026, 1000 medições por circuito: 3×3 costa 240/1000 (24,0%), 3×3 dir. 92/1000 (9,2%), 4×4 costa 64/1000 (6,4%), 4×4 dir. 1/1000 (0,1%) | `results/exp05_job.json`, `exp05_counts.json` |
+| Layouts | 6 sementes de transpilação (1 a 6) por caso, nos 3 chips; Kingston ainda com a semente 2026 no mesmo job de 26/11 | `results/exp07b*`, `exp16_chip.json` |
+| Modelo exponencial | 92 pontos (46 por família, agrupando costa8 em costa e direcional8 em direcional): 12 médias da Tabela 1, 72 compilações (4 casos × 6 layouts × 3 chips), 4 pontos 3×3 e 4×4 no Kingston, 4 pontos de 8 peças; reajuste fora da amostra com os 44 pontos 2×2 e 2×3 de cada família; ajuste de ln(v_ideal/v) contra G, pela origem, sem pesos, sem exclusões | `exp12_modelo_ruido.py`, `results/exp12_modelo_ruido.json` (lista os 92 pontos, com chip, fonte e G) |
+| Mapas maiores (gerador equivalente) | 3×3 a 10×10; o QWFC ideal é representado pelo gerador sequencial equivalente (o circuito exigiria 200 qubits com 4 peças e 300 com 8); CWFC com 300 mapas até 6×6 e 100 acima | `exp13_grids_maiores.py`, `results/exp13*` |
+| HWFC por costura | variantes A, B e C com 2000 montagens cada; A só aceita blocos 2×2 válidos e confere as bordas, com até 400 candidatos por bloco (média de 8–9 blocos válidos testados para os 4 lugares na costa e 33–36 no direcional); tentativa descartada se nenhum serve | `exp09_hwfc2.py`, `results/exp09_hwfc2.json` |
+| HWFC condicionado | $289 = (1+4^2)^2$ circuitos de bloco (bordas esquerda e superior vazias ou com $4^2$ pares), 100 medições por circuito, 28 900 por conjunto, ibm_kingston, 1000 montagens sem descarte; IC95 por percentis (2,5% e 97,5%) de bootstrap com 100 réplicas | `exp11_hwfc_cond_chip.py`, `exp15_revisao.py`, `results/exp11*` |
+| Revisão (layout, bootstrap, jogabilidade) | contagens do job do HWFC condicionado baixadas de novo, sem QPU; conectividade de 300 mapas dungeon8 10×10 por busca em profundidade na vizinhança de 4 | `exp15_revisao.py`, `results/exp15_revisao.json` |
+| Dose-resposta com CZ | 25, 50 e 100 pares de CZ (50, 100 e 200 portas) inseridos depois da transpilação, entre barreiras e sem retranspilar; contagem final conferida no circuito enviado (na costa 2×2 com +200 portas: 148 + 200 = 348 portas físicas) | `exp16_novos_testes_chip.py`, `results/exp16_chip.json` |
+| Poda de estados impossíveis | original e podado no mesmo job, 3 sementes, 2×2, 2×3 e 3×3, 1000 medições; programação linear contínua em L1 (`scipy.optimize.linprog`, solver HiGHS, < 50 ms por circuito) | `exp18_poda_estados_impossiveis.py`, `exp16_lib.py`, `results/exp18*` |
 | Verificação da poda | TVD entre os vetores de estado do circuito original e do podado, no máximo 3,2e-15 nos 6 casos | `verifica_poda_tvd.py` |
 | Baselines | rejeição: p exato por matriz de transferência, tentativas = 1/p; 8 peças: comparação com saída uniformemente aleatória | `exp10_baselines.py`, `exp08_tiles8.py`, `results/exp10*`, `exp08*` |
-| Unity | 36 512 mundos, 8 paisagens, 5 modos, tamanhos 12, 26, 40, 64 e 96; 200 sementes até 40×40, 40 em 64×64 e 12 em 96×96 | `unity-wfc-teste/Resultados_bateria/` |
+| Unity | 36 512 mundos = 8 paisagens × 7 variantes (5 modos, com 3 implementações de menor entropia: original, incremental e heap) × 652 sementes nos tamanhos 12, 26, 40, 64 e 96 (200 até 40×40, 40 em 64×64 e 12 em 96×96) | `unity-wfc-teste/Resultados_bateria/` |
 
 ## 2. Jobs no chip (IBM Quantum, plano gratuito)
 
@@ -35,7 +35,7 @@ Complementa o artigo. Aqui estão o inventário dos experimentos, as regras das 
 | Dose-resposta, códigos de bits | ibm_kingston | dc45taeq4uuc73a86o80 | 2026-11-26 |
 | Poda | ibm_kingston | dc465seq4uuc73a87c8g | 2026-11-26 |
 
-Tempo de QPU registrado pela IBM no conjunto dos experimentos: cerca de 174 s. As taxas das tabelas são brutas, sem correção de leitura; a correção (inversa tensorial por qubit, negativos cortados, contagens arredondadas) foi testada à parte em `exp05.py`.
+Tempo de QPU registrado pela IBM no conjunto dos experimentos: cerca de 174 s. As taxas das tabelas são brutas, sem correção de leitura; a correção (inversa tensorial por qubit, calibrada com circuitos $|0\rangle^{\otimes n}$ e $|1\rangle^{\otimes n}$ nos mesmos qubits físicos e no mesmo job, com valores negativos zerados, renormalização e arredondamento inteiro) foi testada à parte em `exp05.py`.
 
 Segredos: as credenciais da IBM nunca ficam no código. `exp04_ibm_real.py` lê as variáveis de ambiente `IBM_QUANTUM_TOKEN` e `IBM_QUANTUM_CRN`.
 

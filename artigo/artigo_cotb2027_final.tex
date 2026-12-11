@@ -69,25 +69,23 @@
 \title{Procedural Map Generation with Wave Function Collapse: Classical, Quantum and Hybrid Versions, from Simulators to Real IBM Chips}
 \translatedtitle{portuguese}{Geração Procedural de Mapas por Wave Function Collapse: Versões Clássica, Quântica e Híbrida, do Simulador a Chips IBM Reais}
 
-\author{[Nome Completo do Primeiro Autor]}
+\author{Diego Caldas Pereira}
 \affiliation{%
-  \institution{[Instituição do Autor]}
-  \streetaddress{[Endereço]}
-  \city{[Cidade]}
-  \state{[Estado]}
-  \country{[País]}}
-\email{[email@instituicao.br]}
+  \institution{Centro Universitário Estácio de Belém, Unidade José Malcher}
+  \city{Belém}
+  \state{PA}
+  \country{Brasil}}
+\email{202503218714@alunos.estacio.br}
 
 %% ORIENTADOR(A): bloco reservado. Se houver mais de um, copie o bloco.
 %% O cabeçalho passa a mostrar "primeiro autor et al." quando há mais de 3 autores.
-\author{[Nome Completo do(a) Orientador(a)] (orientador(a))}
+\author{Frederico Guilherme Santana da Silva Filho}
 \affiliation{%
-  \institution{[Instituição do(a) Orientador(a)]}
-  \streetaddress{[Endereço]}
-  \city{[Cidade]}
-  \state{[Estado]}
-  \country{[País]}}
-\email{[email.orientador@instituicao.br]}
+  \institution{Centro Universitário Estácio de Belém, Unidade José Malcher}
+  \city{Belém}
+  \state{PA}
+  \country{Brasil}}
+\email{frederico.filho@estacio.br}
 
 \begin{abstract}
 Wave Function Collapse (WFC) generates maps from tile adjacency rules. Heese (2024) proposed a quantum version (QWFC), in which a circuit prepares the distribution of maps, and a hybrid version (HWFC) that splits the map into blocks. This paper compares classical WFC (CWFC), QWFC and HWFC on an ideal simulator, on calibrated noisy simulators and on three real IBM Heron chips. On the ideal simulator, the QWFC distribution equals that of the classical generator with the same cell order, with total variation distance near $10^{-15}$. In all tests up to 10$\times$10, every map from CWFC with constraint propagation was valid; this is an experimental observation, not a guarantee. Here, valid means consistent with the local adjacency rules; playability was not assessed. On real chips, the valid-map rate drops from 0.52--0.76 in 2$\times$2 grids to 0.001--0.064 in 4$\times$4 grids. A simple noise model describes this trend: validity decays exponentially with the number of two-qubit gates, and halves every 215 to 370 gates, although a dose-response test shows that gate count is not an isolated cause. Within a single job, changing the qubit layout shifted the valid-map rate by only 3.6 to 7.7 percentage points, whereas variation between runs on different days was about 10 percentage points. Pruning impossible neighbour states removes 20--28\% of the two-qubit gates and raises validity by up to 12 percentage points. The validity of stitched HWFC comes from its classical filter. In a classical game-engine prototype (no quantum circuit) with maps of up to 96$\times$96, fixed-order generation failed with mandatory cells, but propagating them first gave 100\% valid maps. No evidence of quantum advantage was found.
@@ -248,7 +246,7 @@ Em simulador ideal, o QWFC reproduz o gerador clássico de mesma ordem. Em chips
 \textbf{Trabalhos futuros.}\label{sec:trabalhos_futuros} Propõe-se repetir os experimentos em chip numa campanha de vários dias, para separar a variação entre execuções, executar o HWFC condicionado com sessões e em mais chips, comparar com o WFC aninhado~\cite{nie2024}, medir o tempo até a solução~\cite{koch2026} e analisar a variedade dos mapas pela análise de alcance expressivo~\cite{smith2010}.
 
 \section*{Agradecimentos}
-[Inclua aqui os agradecimentos completos: agências de fomento, número de processo/bolsa, colaboradores e instituições de apoio.]
+Os autores agradecem à IBM Quantum pelo acesso gratuito aos processadores quânticos.
 
 \section*{Declaração de Uso de Inteligência Artificial}
 Foram utilizadas ferramentas de IA generativa: Perplexity e Claude (Anthropic) na busca de artigos e na pesquisa geral sobre o tema; Claude no apoio à implementação do código dos experimentos e à execução e organização dos resultados; e o Antigravity, com agente Gemini 4 e a ferramenta \texttt{generate\_image}, que usa o modelo de imagem Nano Banana 3 do Google, na geração das texturas do tileset da Figura~\ref{fig:ilustracao}. Os autores definiram o problema e as questões de pesquisa, escolheram os experimentos, revisaram o texto e os resultados e conferiram as referências. Os autores assumem total responsabilidade pela precisão, originalidade e integridade científica do trabalho.

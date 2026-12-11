@@ -41,7 +41,9 @@ Segredos: as credenciais da IBM nunca ficam no código. `exp04_ibm_real.py` lê 
 
 ## 3. Versões e ambiente
 
-- Experimentos de 10 a 11/11/2026: Python 3.13, Qiskit 2.6.2, Qiskit Aer 0.18.2 e qiskit-ibm-runtime 0.51 a 0.52, segundo o rascunho de 11/11. Para os experimentos de 26/11, a versão não foi gravada.
+- Simuladores com ruído (Exp. 2, 09/11/2026): Qiskit 2.6.2, Qiskit Aer 0.18.2 e qiskit-ibm-runtime 0.51.0, anotados no dia em `wfc-bench/anotacoes_resultados.md`.
+- Experimentos em chip de 10 e 11/11/2026: Python 3.13, Qiskit 2.6.2, Qiskit Aer 0.18.2 e qiskit-ibm-runtime 0.51 a 0.52, segundo o rascunho do artigo de 11/11. Para os experimentos de 26/11, a versão não foi gravada.
+- Retratos do FakeTorino e do FakeSherbrooke no qiskit-ibm-runtime 0.51.0: calibração de 26/02/2025 (`last_update_date` de `props_torino.json`, versão 1.0.54, e de `props_sherbrooke.json`, versão 1.6.58). Eles não representam os chips nos dias dos experimentos.
 - Verificação do TVD da poda (10/12/2026): Qiskit 2.6.3, Qiskit Aer 0.18.4, SciPy 1.18.1, NumPy 2.5.3.
 - Os retratos do FakeTorino e do FakeSherbrooke são os que acompanham a versão do Qiskit instalada, e podem ser mais antigos que os chips reais.
 - Unity 6000.5.3f1; a bateria roda fora do editor com Mono 6.8.0.105, uma thread.

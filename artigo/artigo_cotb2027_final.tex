@@ -108,7 +108,7 @@ As contribuições são cinco: (i) avaliação com margens de erro e repetiçõe
 
 \begin{figure*}[t]
   \centering
-  \includegraphics[width=0.42\textwidth]{figura_ilustracao_wfc.png}
+  \includegraphics[width=0.7\textwidth]{figura_ilustracao_wfc.png}
   \caption{Como o WFC funciona. (a) Peças e regras de vizinhança. (b) No início, cada casa pode receber várias peças; escolhe-se a casa com menos opções. (c) Uma peça é sorteada para essa casa, e as casas vizinhas perdem as opções que deixaram de ser permitidas. (d) Sala de masmorra 12$\times$8 gerada por WFC, com peças de parede, piso e baús; exemplo ilustrativo, fora das medições. Texturas geradas com IA no Antigravity. Fonte: elaborado pelos autores.}
   \label{fig:ilustracao}
 \end{figure*}
@@ -199,12 +199,12 @@ No 4$\times$4 do Kingston, foram medidos 6,4\% de mapas válidos na costa e 0,1\
   \label{fig:grandes}
 \end{figure}
 
-\begin{figure*}[t]
+\begin{figure}[t]
   \centering
-  \includegraphics[width=0.35\textwidth]{figura_unity.png}
+  \includegraphics[width=0.8\columnwidth]{figura_unity_2x2.png}
   \caption{Capturas do protótipo em Unity 6, com 13 peças, mapas de 26$\times$26 e semente 1. (a, c) CWFC, sem casas erradas. (b, d) Ordem fixa no protótipo clássico, que segue o modelo do QWFC ideal sem executar circuito, com 49 e 2 casas erradas marcadas por cones vermelhos. Casa errada é uma casa que viola uma regra de vizinhança com alguma vizinha.}
   \label{fig:unity}
-\end{figure*}
+\end{figure}
 
 \textbf{Poda dos estados impossíveis.} Algumas combinações de vizinhos nunca ocorrem no gerador, como duas peças que a regra proíbe lado a lado. Os ângulos das rotações controladas nesses estados são livres e foram escolhidos por programação linear, que minimiza a soma dos módulos dos coeficientes da decomposição de Möttönen, com o solver HiGHS, para zerar o máximo de rotações. Um estado é impossível quando a combinação de vizinhas (esquerda, acima) nunca ocorre em mapas de probabilidade positiva do gerador ideal. A distribuição ideal não muda: o TVD entre o circuito podado e o original, pelo vetor de estado, foi de no máximo $3{,}2\cdot10^{-15}$ nos 6 casos de 4 peças em 2$\times$2, 2$\times$3 e 3$\times$3. As portas de 2 qubits caem de 20 a 28\%; no 3$\times$3 costa, de 603 para 456 na média de 3 layouts, enquanto o layout isolado da Tabela~\ref{tab:chips} tinha 624. No Kingston, com circuito original e podado no mesmo job, 3 layouts e 1000 medições cada, a validade média subiu de 25,0\% para 36,8\% na costa 3$\times$3, de 11,0\% para 18,8\% no direcional 3$\times$3 e, na costa 2$\times$3 e no direcional 2$\times$2, de 6 a 7 pontos. Os percentuais são médias dos 3 layouts; a diferença por layout, com IC95, está no material de reprodução. Não houve ganho nos outros dois casos pequenos, com $-1{,}2$ e $+1{,}3$ pontos, dentro do ruído de cerca de 1,5 ponto. Ao contrário da dose-resposta, aqui $G$ muda de fato e a validade responde. Como a poda também muda a estrutura e a posição das operações, o resultado é consistente com o benefício da redução e da reorganização do circuito, e não confirma o número de portas como causa exclusiva. Resultados negativos: a supressão de erro do Sampler, com \emph{dynamical decoupling} e \emph{Pauli twirling}, reduziu a validade em 9 a 16 pontos.
 

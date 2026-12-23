@@ -1,0 +1,128 @@
+{
+ "QPU_s_cobrados": 13.0,
+ "medicoes": 36000,
+ "ms_por_medicao": 0.3611111111111111,
+ "nota": "tempo cobrado de QPU; não inclui fila, transpilação nem ida e volta (a latência do job foi 18 s para 36000 medições)",
+ "casos": [
+  {
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "original",
+   "taxa_validos": 0.7733333333333334,
+   "medicoes_por_mapa_valido": 1.2931034482758619,
+   "QPU_ms_por_mapa_valido": 0.4669540229885057,
+   "CWFC_ms_por_mapa_valido": 0.3613275033333352,
+   "razao_QPU_sobre_CWFC": 1.2923290330261048
+  },
+  {
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "podado",
+   "taxa_validos": 0.7873333333333333,
+   "medicoes_por_mapa_valido": 1.2701100762066047,
+   "QPU_ms_por_mapa_valido": 0.458650860852385,
+   "CWFC_ms_por_mapa_valido": 0.3613275033333352,
+   "razao_QPU_sobre_CWFC": 1.2693494312534137
+  },
+  {
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "original",
+   "taxa_validos": 0.556,
+   "medicoes_por_mapa_valido": 1.7985611510791366,
+   "QPU_ms_por_mapa_valido": 0.649480415667466,
+   "CWFC_ms_por_mapa_valido": 0.5810009433333363,
+   "razao_QPU_sobre_CWFC": 1.1178646491367934
+  },
+  {
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "podado",
+   "taxa_validos": 0.6066666666666666,
+   "medicoes_por_mapa_valido": 1.6483516483516485,
+   "QPU_ms_por_mapa_valido": 0.5952380952380953,
+   "CWFC_ms_por_mapa_valido": 0.5810009433333363,
+   "razao_QPU_sobre_CWFC": 1.024504524593501
+  },
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "original",
+   "taxa_validos": 0.2776666666666667,
+   "medicoes_por_mapa_valido": 3.601440576230492,
+   "QPU_ms_por_mapa_valido": 1.3005202080832332,
+   "CWFC_ms_por_mapa_valido": 0.8919816333333349,
+   "razao_QPU_sobre_CWFC": 1.4580123171630675
+  },
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "podado",
+   "taxa_validos": 0.3586666666666667,
+   "medicoes_por_mapa_valido": 2.7881040892193307,
+   "QPU_ms_por_mapa_valido": 1.006815365551425,
+   "CWFC_ms_por_mapa_valido": 0.8919816333333349,
+   "razao_QPU_sobre_CWFC": 1.128740018770293
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "original",
+   "taxa_validos": 0.668,
+   "medicoes_por_mapa_valido": 1.497005988023952,
+   "QPU_ms_por_mapa_valido": 0.540585495675316,
+   "CWFC_ms_por_mapa_valido": 0.26802606333332574,
+   "razao_QPU_sobre_CWFC": 2.0169139111035883
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "podado",
+   "taxa_validos": 0.6920000000000001,
+   "medicoes_por_mapa_valido": 1.445086705202312,
+   "QPU_ms_por_mapa_valido": 0.5218368657675015,
+   "CWFC_ms_por_mapa_valido": 0.26802606333332574,
+   "razao_QPU_sobre_CWFC": 1.9469631396202267
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "original",
+   "taxa_validos": 0.43133333333333335,
+   "medicoes_por_mapa_valido": 2.3183925811437405,
+   "QPU_ms_por_mapa_valido": 0.8371973209685728,
+   "CWFC_ms_por_mapa_valido": 0.45781863000000794,
+   "razao_QPU_sobre_CWFC": 1.8286659085248635
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "podado",
+   "taxa_validos": 0.448,
+   "medicoes_por_mapa_valido": 2.232142857142857,
+   "QPU_ms_por_mapa_valido": 0.8060515873015872,
+   "CWFC_ms_por_mapa_valido": 0.45781863000000794,
+   "razao_QPU_sobre_CWFC": 1.7606351827612898
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "original",
+   "taxa_validos": 0.136,
+   "medicoes_por_mapa_valido": 7.352941176470588,
+   "QPU_ms_por_mapa_valido": 2.6552287581699345,
+   "CWFC_ms_por_mapa_valido": 1.0824410666666633,
+   "razao_QPU_sobre_CWFC": 2.4530007590589777
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "podado",
+   "taxa_validos": 0.20266666666666666,
+   "medicoes_por_mapa_valido": 4.934210526315789,
+   "QPU_ms_por_mapa_valido": 1.7817982456140349,
+   "CWFC_ms_por_mapa_valido": 1.0824410666666633,
+   "razao_QPU_sobre_CWFC": 1.6460926146316823
+  }
+ ]
+}

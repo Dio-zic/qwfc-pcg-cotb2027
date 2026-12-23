@@ -1,0 +1,18 @@
+{
+ "saida_Vale.txt": {
+  "amostras_C#": 200000,
+  "mapas_distintos_exatos": 3455185,
+  "mapas_distintos_C#": 18226,
+  "TVD_C#_vs_exata": 0.08975,
+  "TVD_so_por_ruido_de_amostragem": 0.09165,
+  "amostras_C#_fora_do_suporte_exato": 0
+ },
+ "saida_Montanha.txt": {
+  "amostras_C#": 200000,
+  "mapas_distintos_exatos": 256,
+  "mapas_distintos_C#": 212,
+  "TVD_C#_vs_exata": 0.00586,
+  "TVD_so_por_ruido_de_amostragem": 0.00717,
+  "amostras_C#_fora_do_suporte_exato": 0
+ }
+}

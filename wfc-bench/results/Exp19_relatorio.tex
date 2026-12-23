@@ -1,0 +1,33 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[brazil]{babel}\usepackage{graphicx,booktabs,geometry}\geometry{margin=2.2cm}
+\title{Exp.\ 19 e verifica\c{c}\~ao C\#: variedade, jogabilidade e equival\^encia}
+\date{23/12/2026}\author{}
+\begin{document}\maketitle
+\section*{Resumo}
+Tr\^es verifica\c{c}\~oes sem usar o chip, pedidas na devolutiva do orientador. Os resultados valem para o QWFC \emph{ideal} (distribui\c{c}\~ao exata do circuito, filtrada para mapas v\'alidos). N\~ao medem o chip.
+\begin{itemize}
+\item \textbf{Variedade e jogabilidade (dungeon8).} O QWFC ideal gera mapas v\'alidos com mais ch\~ao fragmentado e menos mapas de uma regi\~ao s\'o do que o CWFC.
+\item \textbf{Equival\^encia C\#.} A ordem fixa do Unity (c\'odigo C\# real) bate com a distribui\c{c}\~ao exata calculada em Python.
+\end{itemize}
+\section*{1. Variedade e jogabilidade}
+400 mapas v\'alidos por m\'etodo e tamanho. Ch\~ao = Ch\~ao, Ba\'u ou Ponte, vizinhan\c{c}a de 4. Intervalos de 95\% por bootstrap no arquivo JSON.
+\begin{center}\begin{tabular}{lrrrr}\toprule
+ & \multicolumn{2}{c}{6$\times$6} & \multicolumn{2}{c}{8$\times$8}\\ & CWFC & Ordem fixa & CWFC & Ordem fixa\\\midrule
+Densidade de ch\~ao & 0,53 & 0,45 & 0,54 & 0,45\\
+Regi\~oes de ch\~ao (m\'edia) & 1,80 & 2,19 & 2,34 & 3,02\\
+Mapas com uma regi\~ao s\'o (\%) & 41,8 & 32,5 & 31,5 & 18,5\\
+Todos os ba\'us na maior regi\~ao (\%) & 92,4 & 90,7 & 86,8 & 80,8\\
+Entropia de pe\c{c}as (bits) & 1,46 & 1,65 & 1,51 & 1,73\\
+C\'elulas ERA ocupadas (de 100) & 38 & 42 & 47 & 52\\\bottomrule\end{tabular}\end{center}
+Diverg\^encia de Jensen--Shannon dos padr\~oes 2$\times$2 entre CWFC e ordem fixa: 0,032 bits nos dois tamanhos. Entre duas metades do pr\'oprio CWFC: 0,009 bits. A diferen\c{c}a \'e cerca de 3,6 vezes o ru\'ido de amostragem.
+
+\textbf{Leitura.} A ordem fixa \'e um pouco mais variada (mais c\'elulas ERA, mais entropia), mas isso vem de mapas mais picados: mais regi\~oes e menos mapas conexos. A vantagem em variedade \'e, em parte, perda de qualidade. A diferen\c{c}a cresce com o tamanho. Ainda \'e preciso medir o QWFC com ru\'ido (FakeTorino) e o h\'ibrido.
+\begin{center}\includegraphics[width=.85\linewidth]{exp19_era.pdf}\end{center}
+\section*{2. Equival\^encia C\# $\times$ Python}
+Harness C\# chama a ordem fixa real do Unity (\texttt{Wfc.Fixed}, por reflex\~ao), com pesos e dom\'inios reais, grade 3$\times$3, 200\,000 sementes. Python calcula a distribui\c{c}\~ao exata com a mesma regra e os mesmos pesos.
+\begin{center}\begin{tabular}{lrrr}\toprule Paisagem & TVD C\#--exata & TVD s\'o por ru\'ido & Mapas fora do suporte\\\midrule
+Vale & 0,0898 & 0,0917 & 0\\ Montanha & 0,0059 & 0,0072 & 0\\\bottomrule\end{tabular}\end{center}
+A dist\^ancia observada \'e a esperada s\'o por amostragem (o Vale tem 3,5 milh\~oes de mapas poss\'iveis). Nenhum mapa do C\# caiu fora do suporte exato. Isso confirma a equival\^encia da ordem fixa no C\#, para esses dois casos. Compilado com Mono, n\~ao com o editor do Unity.
+\section*{Limites}
+Resultados do QWFC ideal, uma tabela de pe\c{c}as (dungeon8) e dois tamanhos. A jogabilidade usa regras simples de conectividade. Scripts: \texttt{wfc-bench/exp19\_era\_jogabilidade.py}, \texttt{unity-wfc-teste/Verificacao\_Python/}.
+\end{document}

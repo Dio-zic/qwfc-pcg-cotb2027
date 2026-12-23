@@ -1,0 +1,254 @@
+{
+ "backend_falso": "FakeTorino",
+ "rodado_em": "2026-12-23 18:44:56",
+ "casos": [
+  {
+   "tileset": "costa",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 150,
+   "profundidade": 395,
+   "qubits_fisicos": [
+    80,
+    81,
+    92,
+    98,
+    99,
+    100,
+    101,
+    111
+   ],
+   "medicoes": 1000,
+   "validos": 725,
+   "taxa": 0.725,
+   "ic95": [
+    0.6965038324731362,
+    0.7517741261813015
+   ],
+   "segundos": 1.0
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x2",
+   "versao": "original",
+   "portas_2q": 144,
+   "profundidade": 348,
+   "qubits_fisicos": [
+    92,
+    99,
+    100,
+    101,
+    102,
+    103,
+    111,
+    120
+   ],
+   "medicoes": 1000,
+   "validos": 556,
+   "taxa": 0.556,
+   "ic95": [
+    0.52504916226501,
+    0.5865222407778723
+   ],
+   "segundos": 1.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 294,
+   "profundidade": 684,
+   "qubits_fisicos": [
+    80,
+    81,
+    92,
+    93,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    111,
+    120
+   ],
+   "medicoes": 1000,
+   "validos": 498,
+   "taxa": 0.498,
+   "ic95": [
+    0.46707750013942995,
+    0.5289378068947527
+   ],
+   "segundos": 5.1
+  },
+  {
+   "tileset": "direcional",
+   "grid": "2x3",
+   "versao": "original",
+   "portas_2q": 307,
+   "profundidade": 599,
+   "qubits_fisicos": [
+    92,
+    93,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    111,
+    119,
+    120,
+    121
+   ],
+   "medicoes": 1000,
+   "validos": 322,
+   "taxa": 0.322,
+   "ic95": [
+    0.2937691136001204,
+    0.35159321244214664
+   ],
+   "segundos": 9.5
+  },
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 644,
+   "profundidade": 1168,
+   "qubits_fisicos": [
+    55,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    73,
+    80,
+    81,
+    82,
+    83,
+    84,
+    92,
+    99
+   ],
+   "medicoes": 300,
+   "validos": 66,
+   "taxa": 0.22,
+   "ic95": [
+    0.17682744565907954,
+    0.27025261833694736
+   ],
+   "segundos": 103.9
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "original",
+   "portas_2q": 591,
+   "profundidade": 1093,
+   "qubits_fisicos": [
+    17,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    56
+   ],
+   "medicoes": 300,
+   "validos": 24,
+   "taxa": 0.08,
+   "ic95": [
+    0.05434685522961749,
+    0.11627324076442291
+   ],
+   "segundos": 96.0
+  },
+  {
+   "tileset": "costa",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 444,
+   "profundidade": 812,
+   "qubits_fisicos": [
+    18,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    56,
+    68,
+    69
+   ],
+   "medicoes": 300,
+   "validos": 68,
+   "taxa": 0.22666666666666666,
+   "ic95": [
+    0.18291950348751995,
+    0.2773253208895539
+   ],
+   "segundos": 71.9
+  },
+  {
+   "tileset": "direcional",
+   "grid": "3x3",
+   "versao": "podado",
+   "portas_2q": 482,
+   "profundidade": 868,
+   "qubits_fisicos": [
+    12,
+    18,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    56,
+    69
+   ],
+   "medicoes": 300,
+   "validos": 29,
+   "taxa": 0.09666666666666666,
+   "ic95": [
+    0.06815029462988952,
+    0.13538170231676833
+   ],
+   "segundos": 77.2
+  }
+ ]
+}

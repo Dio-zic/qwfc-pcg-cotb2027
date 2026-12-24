@@ -9,7 +9,8 @@ Fluxo:
     python exp19_campanha_dias.py simular --fake FakeTorino         # ensaio local do fluxo inteiro, sem IBM
 
 Circuitos: os 4 casos pequenos (costa e direcional, 2x2 e 2x3) e o 3x3 costa e direcional, original e podado
-(exp16_lib), 1000 medições cada: 8 circuitos por job.
+(exp16_lib), e o 3x3 costa com casas obrigatórias (litoral e pico), ordem fixa com e sem pré-propagação (Exp. 21),
+1000 medições cada: 12 circuitos por job.
 Credenciais: IBM_QUANTUM_TOKEN e IBM_QUANTUM_CRN nas variáveis de ambiente, ou a conta salva com
 QiskitRuntimeService.save_account(). Nada de credencial é gravado aqui.
 """
@@ -23,7 +24,10 @@ QPY, META, JOBS, COUNTS, OUT = ("results/exp19_circuitos.qpy", "results/exp19_me
                                 "results/exp19_counts.json", "results/exp19.json")
 CASOS = [("costa", "2x2", "original"), ("direcional", "2x2", "original"), ("costa", "2x3", "original"),
          ("direcional", "2x3", "original"), ("costa", "3x3", "original"), ("direcional", "3x3", "original"),
-         ("costa", "3x3", "podado"), ("direcional", "3x3", "podado")]
+         ("costa", "3x3", "podado"), ("direcional", "3x3", "podado"),
+         # casas obrigatórias (Exp. 21): ordem fixa com e sem domínios pré-propagados
+         ("costa", "3x3", "fixa:litoral"), ("costa", "3x3", "fixa_pre:litoral"),
+         ("costa", "3x3", "fixa:pico"), ("costa", "3x3", "fixa_pre:pico")]
 SHOTS, SEED = 1000, 2026
 
 
@@ -43,11 +47,21 @@ def carregar(p, padrao):
     return json.load(open(p)) if os.path.exists(p) else padrao
 
 
+def dominio(ts, g, v):
+    """Domínios das casas para os casos com casas obrigatórias; None nos demais."""
+    if ":" not in v: return None
+    from exp21_pre_propagado import dominios, pre_propagar
+    versao, cen = v.split(":"); R, C = map(int, g.split("x")); d = dominios(cen, R, C)
+    return pre_propagar(TILESETS[ts](), d) if versao == "fixa_pre" else d
+
+
 def montar():
+    from exp21_pre_propagado import circuito_dom
     out = []
     for ts, g, v in CASOS:
-        R, C = map(int, g.split("x")); t = TILESETS[ts]()
-        out.append(qwfc.build_circuit(t, R, C) if v == "original" else build_circuit_sem_estados_impossiveis(t, R, C))
+        R, C = map(int, g.split("x")); t = TILESETS[ts](); d = dominio(ts, g, v)
+        if d is not None: out.append(circuito_dom(t, d))
+        else: out.append(qwfc.build_circuit(t, R, C) if v == "original" else build_circuit_sem_estados_impossiveis(t, R, C))
     return out
 
 
@@ -75,9 +89,18 @@ def calibracao(backend, meta):
     return {"porta_2q": op2, "erro_2q_mediano": med(e2), "erro_leitura_mediano": med([x for x in leitura.values() if x is not None])}
 
 
-def taxa(counts, ts, g):
+def taxa(counts, ts, g, v="original"):
+    """Mapa válido = respeita as regras de vizinhança e, nos casos com casas obrigatórias, também essas casas
+    (o ruído pode trocar os bits de uma casa obrigatória)."""
     R, C = map(int, g.split("x")); t = TILESETS[ts]()
-    ok = sum(n * is_valid(qwfc.bitstring_to_grid(b.replace(" ", ""), R, C), t) for b, n in counts.items())
+    obrig = None
+    if ":" in v:
+        from exp21_pre_propagado import dominios
+        obrig = dominios(v.split(":")[1], R, C)
+    def ok_mapa(m):
+        if not is_valid(m, t): return False
+        return obrig is None or all(obrig[i, j, m[i, j]] for i in range(R) for j in range(C))
+    ok = sum(n * ok_mapa(qwfc.bitstring_to_grid(b.replace(" ", ""), R, C)) for b, n in counts.items())
     return ok, sum(counts.values())
 
 
@@ -124,7 +147,7 @@ def analisar(a):
     for j in D["jobs"]:
         if j["job_id"] not in C: continue
         for m, cnt in zip(M["casos"], C[j["job_id"]]["counts"]):
-            k, n = taxa(cnt, m["tileset"], m["grid"]); lo, hi = wilson(k, n)
+            k, n = taxa(cnt, m["tileset"], m["grid"], m["versao"]); lo, hi = wilson(k, n)
             out.append({"dia": j["enviado_em"][:10], "job_id": j["job_id"], **{x: m[x] for x in ("tileset", "grid", "versao", "portas_2q")},
                         "validos": k, "medicoes": n, "taxa": k / n, "ic95": [lo, hi], **j["calibracao"]})
     json.dump(out, open(OUT, "w"), indent=1)
@@ -140,7 +163,7 @@ def simular(a):
     rows = []
     for m, q in zip(meta, tq):  # um circuito por vez; o 3x3 com ruído é lento, então usa menos medições
         sh = a.shots if m["grid"] != "3x3" else min(a.shots, 300); t0 = time.time()
-        k, n = taxa(sim.run(q, shots=sh, seed_simulator=SEED).result().get_counts(), m["tileset"], m["grid"]); lo, hi = wilson(k, n)
+        k, n = taxa(sim.run(q, shots=sh, seed_simulator=SEED).result().get_counts(), m["tileset"], m["grid"], m["versao"]); lo, hi = wilson(k, n)
         rows.append({**m, "medicoes": n, "validos": k, "taxa": k / n, "ic95": [lo, hi], "segundos": round(time.time() - t0, 1)})
         print(f"{m['tileset']:10s} {m['grid']} {m['versao']:8s} {m['portas_2q']:4d} portas  {k/n:.3f} [{lo:.3f}, {hi:.3f}]  ({n} medições, {time.time()-t0:.0f} s)", flush=True)
     json.dump({"backend_falso": a.fake, "rodado_em": time.strftime("%Y-%m-%d %H:%M:%S"), "casos": rows}, open("results/exp19_simulado.json", "w"), indent=1)

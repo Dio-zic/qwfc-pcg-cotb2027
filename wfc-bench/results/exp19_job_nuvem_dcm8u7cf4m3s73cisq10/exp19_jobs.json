@@ -1,0 +1,14 @@
+{
+ "jobs": [
+  {
+   "job_id": "dcm8u7cf4m3s73cisq10",
+   "backend": "ibm_kingston",
+   "enviado_em": "2026-12-24 03:18:53",
+   "calibracao": {
+    "porta_2q": "cz",
+    "erro_2q_mediano": 0.0015924183148997573,
+    "erro_leitura_mediano": 0.0087890625
+   }
+  }
+ ]
+}

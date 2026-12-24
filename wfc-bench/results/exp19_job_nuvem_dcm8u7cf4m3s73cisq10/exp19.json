@@ -1,0 +1,218 @@
+[
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "2x2",
+  "versao": "original",
+  "portas_2q": 148,
+  "validos": 741,
+  "medicoes": 1000,
+  "taxa": 0.741,
+  "ic95": [
+   0.7129617371729794,
+   0.767193765207996
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "direcional",
+  "grid": "2x2",
+  "versao": "original",
+  "portas_2q": 144,
+  "validos": 617,
+  "medicoes": 1000,
+  "taxa": 0.617,
+  "ic95": [
+   0.58647726964058,
+   0.6466272688597277
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "2x3",
+  "versao": "original",
+  "portas_2q": 301,
+  "validos": 535,
+  "medicoes": 1000,
+  "taxa": 0.535,
+  "ic95": [
+   0.504011245412153,
+   0.5657208814896484
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "direcional",
+  "grid": "2x3",
+  "versao": "original",
+  "portas_2q": 277,
+  "validos": 386,
+  "medicoes": 1000,
+  "taxa": 0.386,
+  "ic95": [
+   0.35631736276500037,
+   0.41655513818341783
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "original",
+  "portas_2q": 624,
+  "validos": 233,
+  "medicoes": 1000,
+  "taxa": 0.233,
+  "ic95": [
+   0.20785061906206123,
+   0.2601928700013394
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "direcional",
+  "grid": "3x3",
+  "versao": "original",
+  "portas_2q": 608,
+  "validos": 101,
+  "medicoes": 1000,
+  "taxa": 0.101,
+  "ic95": [
+   0.08382401052845383,
+   0.12122974279101005
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "podado",
+  "portas_2q": 449,
+  "validos": 291,
+  "medicoes": 1000,
+  "taxa": 0.291,
+  "ic95": [
+   0.26368978249532293,
+   0.31990980257677704
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "direcional",
+  "grid": "3x3",
+  "versao": "podado",
+  "portas_2q": 474,
+  "validos": 97,
+  "medicoes": 1000,
+  "taxa": 0.097,
+  "ic95": [
+   0.08016916166917241,
+   0.116915205718657
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "fixa:litoral",
+  "portas_2q": 299,
+  "validos": 249,
+  "medicoes": 1000,
+  "taxa": 0.249,
+  "ic95": [
+   0.22319257637278497,
+   0.2767284564171533
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "fixa_pre:litoral",
+  "portas_2q": 237,
+  "validos": 572,
+  "medicoes": 1000,
+  "taxa": 0.572,
+  "ic95": [
+   0.5411151997076302,
+   0.6023337470617898
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "fixa:pico",
+  "portas_2q": 465,
+  "validos": 38,
+  "medicoes": 1000,
+  "taxa": 0.038,
+  "ic95": [
+   0.027809004441063313,
+   0.051726920455158004
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ },
+ {
+  "dia": "2026-12-24",
+  "job_id": "dcm8u7cf4m3s73cisq10",
+  "tileset": "costa",
+  "grid": "3x3",
+  "versao": "fixa_pre:pico",
+  "portas_2q": 400,
+  "validos": 127,
+  "medicoes": 1000,
+  "taxa": 0.127,
+  "ic95": [
+   0.10778000911785432,
+   0.14907475275723345
+  ],
+  "porta_2q": "cz",
+  "erro_2q_mediano": 0.0015924183148997573,
+  "erro_leitura_mediano": 0.0087890625
+ }
+]
